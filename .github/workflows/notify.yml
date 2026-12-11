@@ -2,7 +2,7 @@ name: Game news to Discord
 
 on:
   schedule:
-    - cron: "*/30 * * * *"  # every 30 minutes (UTC); GitHub may delay scheduled runs
+    - cron: "17,47 * * * *"  # twice an hour; avoids :00/:30, when GitHub delays or drops scheduled runs
   workflow_dispatch: {}       # manual run button
 
 permissions:
