@@ -52,6 +52,8 @@ FEEDS = [
      "webhook_env": "DISCORD_WEBHOOK_CGWORLD"},
     {"name": "Game Developer", "url": "https://www.gamedeveloper.com/rss.xml", "color": 0x212121,
      "webhook_env": "DISCORD_WEBHOOK_GAMEDEVELOPER"},
+    {"name": "Gamer", "url": "https://www.gamer.ne.jp/feed/news.rdf", "color": 0x0097A7,
+     "webhook_env": "DISCORD_WEBHOOK_GAMER"},
 ]
 
 STATE_FILE = Path(__file__).with_name("seen.json")

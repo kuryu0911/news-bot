@@ -44,6 +44,7 @@ jobs:
           DISCORD_WEBHOOK_DENGEKI: ${{ secrets.DISCORD_WEBHOOK_DENGEKI }}
           DISCORD_WEBHOOK_CGWORLD: ${{ secrets.DISCORD_WEBHOOK_CGWORLD }}
           DISCORD_WEBHOOK_GAMEDEVELOPER: ${{ secrets.DISCORD_WEBHOOK_GAMEDEVELOPER }}
+          DISCORD_WEBHOOK_GAMER: ${{ secrets.DISCORD_WEBHOOK_GAMER }}
         run: python notify.py
 
       - name: Save seen.json
