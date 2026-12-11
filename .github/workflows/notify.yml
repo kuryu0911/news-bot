@@ -52,4 +52,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add seen.json
-          git diff --cached --quiet || (git commit -m "Update seen articles" && git push)
+          # pull first: someone may have edited notify.py while this run was in progress
+          git diff --cached --quiet || (git commit -m "Update seen articles" && git pull --rebase && git push)
