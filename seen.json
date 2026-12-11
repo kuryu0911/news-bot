@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/991/G999102/20261211106/",
   "https://www.4gamer.net/games/574/G057444/20261211105/",
   "https://www.4gamer.net/games/390/G039084/20261211081/",
   "https://www.4gamer.net/games/599/G059954/20261211104/",
@@ -200,6 +201,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=484587",
   "https://automaton-media.com/?p=484578",
   "https://automaton-media.com/?p=484559",
   "https://automaton-media.com/?p=484551",
@@ -653,6 +655,11 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2163742.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2163382.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2162308.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2162026.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/interview/2160587.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2164256.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2164060.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2164053.html?ref=rss",
@@ -718,6 +725,8 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/12/176046.html",
+  "http://www.gamespark.jp/article/2026/12/11/176045.html",
   "http://www.gamespark.jp/article/2026/12/11/176044.html",
   "http://www.gamespark.jp/article/2026/12/11/176043.html",
   "http://www.gamespark.jp/article/2026/12/11/176042.html",
@@ -957,6 +966,8 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/12/192544.html",
+  "https://www.inside-games.jp/article/2026/12/12/192543.html",
   "https://www.inside-games.jp/article/2026/12/11/192542.html",
   "https://www.inside-games.jp/article/2026/12/11/192541.html",
   "https://www.inside-games.jp/article/2026/12/11/192540.html",
@@ -1079,6 +1090,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97130",
   "https://dengekionline.com/article/202612/96914",
   "https://dengekionline.com/article/202612/96885",
   "https://dengekionline.com/article/202612/97079",
