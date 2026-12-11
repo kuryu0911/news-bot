@@ -1,0 +1,55 @@
+name: Game news to Discord
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"  # every 30 minutes (UTC); GitHub may delay scheduled runs
+  workflow_dispatch: {}       # manual run button
+
+permissions:
+  contents: write  # needed to commit seen.json
+
+concurrency:
+  group: game-news
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Post new articles
+        env:
+          # Default channel. Sites whose own secret below is not set post here.
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          # Optional per-site channels.
+          DISCORD_WEBHOOK_4GAMER: ${{ secrets.DISCORD_WEBHOOK_4GAMER }}
+          DISCORD_WEBHOOK_AUTOMATON: ${{ secrets.DISCORD_WEBHOOK_AUTOMATON }}
+          DISCORD_WEBHOOK_GAMEMAKERS: ${{ secrets.DISCORD_WEBHOOK_GAMEMAKERS }}
+          DISCORD_WEBHOOK_DENFAMI: ${{ secrets.DISCORD_WEBHOOK_DENFAMI }}
+          DISCORD_WEBHOOK_FAMITSU: ${{ secrets.DISCORD_WEBHOOK_FAMITSU }}
+          DISCORD_WEBHOOK_GAMEWATCH: ${{ secrets.DISCORD_WEBHOOK_GAMEWATCH }}
+          DISCORD_WEBHOOK_GAMESPARK: ${{ secrets.DISCORD_WEBHOOK_GAMESPARK }}
+          DISCORD_WEBHOOK_GAMEBIZ: ${{ secrets.DISCORD_WEBHOOK_GAMEBIZ }}
+          DISCORD_WEBHOOK_IGNJAPAN: ${{ secrets.DISCORD_WEBHOOK_IGNJAPAN }}
+          DISCORD_WEBHOOK_INSIDE: ${{ secrets.DISCORD_WEBHOOK_INSIDE }}
+          DISCORD_WEBHOOK_DENGEKI: ${{ secrets.DISCORD_WEBHOOK_DENGEKI }}
+          DISCORD_WEBHOOK_CGWORLD: ${{ secrets.DISCORD_WEBHOOK_CGWORLD }}
+          DISCORD_WEBHOOK_GAMEDEVELOPER: ${{ secrets.DISCORD_WEBHOOK_GAMEDEVELOPER }}
+        run: python notify.py
+
+      - name: Save seen.json
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen.json
+          git diff --cached --quiet || (git commit -m "Update seen articles" && git push)
