@@ -15,7 +15,7 @@ concurrency:
 jobs:
   notify:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20  # one message per article; a long backlog takes a while
     steps:
       - uses: actions/checkout@v5
 

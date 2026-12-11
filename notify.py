@@ -56,7 +56,6 @@ FEEDS = [
 
 STATE_FILE = Path(__file__).with_name("seen.json")
 MAX_SEEN_PER_FEED = 500  # keep state file small
-EMBEDS_PER_MESSAGE = 10  # Discord limit
 USER_AGENT = "Mozilla/5.0 (compatible; game-news-discord-notifier)"
 
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
@@ -184,20 +183,21 @@ def main() -> int:
 
         posted = []  # only articles actually sent are marked seen; the rest retry next run
         try:
-            for i in range(0, len(new_articles), EMBEDS_PER_MESSAGE):
-                chunk = new_articles[i : i + EMBEDS_PER_MESSAGE]
-                embeds = [build_embed(feed, a) for a in chunk]
+            # One message per article, so each article can get its own reactions.
+            for a in new_articles:
+                embed = build_embed(feed, a)
                 if DRY_RUN:
-                    for em in embeds:
-                        print(f"  DRY_RUN: {em['title']} {em['url']}")
+                    print(f"  DRY_RUN: {embed['title']} {embed['url']}")
                 else:
-                    post(webhook_url, embeds)
-                posted.extend(chunk)
+                    post(webhook_url, [embed])
+                posted.append(a)
         except Exception as e:
             print(f"[{feed['name']}] post failed: {e}", file=sys.stderr)
             had_error = True
 
         state[feed["url"]] = ([a["id"] for a in reversed(posted)] + seen)[:MAX_SEEN_PER_FEED]
+        if not DRY_RUN:
+            save_state(state)  # save per site, so a timeout mid-run does not cause reposts
 
     if not DRY_RUN:
         save_state(state)
