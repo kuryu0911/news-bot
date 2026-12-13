@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/002/G100266/20261213006/",
   "https://www.4gamer.net/games/999/G999905/20261213004/",
   "https://www.4gamer.net/games/999/G999905/20261213002/",
   "https://www.4gamer.net/games/066/G106680/20261213003/",
@@ -529,6 +530,8 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97160",
+  "https://www.famitsu.com/article/202612/96808",
   "https://www.famitsu.com/article/202612/97244",
   "https://www.famitsu.com/article/202612/97159",
   "https://www.famitsu.com/article/202612/97168",
@@ -830,6 +833,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/13/176084.html",
   "http://www.gamespark.jp/article/2026/12/13/176083.html",
   "http://www.gamespark.jp/article/2026/12/13/176082.html",
   "http://www.gamespark.jp/article/2026/12/13/176081.html",
@@ -994,6 +998,7 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436717",
   "https://gamebiz.jp/news/436716",
   "https://gamebiz.jp/news/436715",
   "https://gamebiz.jp/news/436658",
@@ -1073,6 +1078,7 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/games/84781/springs-eternalgone-home",
   "https://jp.ign.com/android/84780/1214",
   "https://jp.ign.com/games/84616/wii20",
   "https://jp.ign.com/games/84777/star-wars-knights-of-the-old-republic-rpgthe-game-awards-2026",
@@ -1314,6 +1320,8 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97205",
+  "https://dengekionline.com/article/202612/97136",
   "https://dengekionline.com/article/202612/97194",
   "https://dengekionline.com/article/202612/96859",
   "https://dengekionline.com/article/202612/97204",
