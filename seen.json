@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/369/G036904/20261214007/",
   "https://www.4gamer.net/games/066/G106682/20261214003/",
   "https://www.4gamer.net/games/002/G100266/20261214005/",
   "https://www.4gamer.net/games/066/G106690/20261214006/",
@@ -240,6 +241,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=484863",
   "https://automaton-media.com/?p=484855",
   "https://automaton-media.com/?p=484833",
   "https://automaton-media.com/?p=484803",
@@ -821,6 +823,7 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2164532.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2164525.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2164517.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2164476.html?ref=rss",
@@ -911,6 +914,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/14/176099.html",
   "http://www.gamespark.jp/article/2026/12/14/176098.html",
   "http://www.gamespark.jp/article/2026/12/14/176097.html",
   "http://www.gamespark.jp/article/2026/12/14/176096.html",
@@ -1090,6 +1094,8 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436741",
+  "https://gamebiz.jp/news/436739",
   "https://gamebiz.jp/news/436738",
   "https://gamebiz.jp/news/436737",
   "https://gamebiz.jp/news/436736",
@@ -1252,6 +1258,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/14/192646.html",
   "https://www.inside-games.jp/article/2026/12/14/192645.html",
   "https://www.inside-games.jp/article/2026/12/14/192644.html",
   "https://www.inside-games.jp/article/2026/12/14/192643.html",
