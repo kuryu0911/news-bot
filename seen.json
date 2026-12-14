@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/893/G089379/20261214037/",
   "https://www.4gamer.net/games/918/G091850/20261214036/",
   "https://www.4gamer.net/games/067/G106725/20261214035/",
   "https://www.4gamer.net/games/991/G999106/20261214008/",
@@ -619,6 +620,8 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97362",
+  "https://www.famitsu.com/article/202612/97339",
   "https://www.famitsu.com/article/202612/97264",
   "https://www.famitsu.com/article/202612/97297",
   "https://www.famitsu.com/article/202612/97174",
@@ -977,6 +980,8 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/14/176121.html",
+  "http://www.gamespark.jp/article/2026/12/14/176120.html",
   "http://www.gamespark.jp/article/2026/12/14/176119.html",
   "http://www.gamespark.jp/article/2026/12/14/176118.html",
   "http://www.gamespark.jp/article/2026/12/14/176117.html",
@@ -1311,6 +1316,18 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/goty2026/84804/2026goty",
+  "https://jp.ign.com/goty2026/84803/2026goty",
+  "https://jp.ign.com/goty2026/84801/2026goty",
+  "https://jp.ign.com/goty2026/84800/2026goty",
+  "https://jp.ign.com/goty2026/84798/2026goty",
+  "https://jp.ign.com/goty2026/84797/2026goty",
+  "https://jp.ign.com/goty2026/84795/2026goty",
+  "https://jp.ign.com/goty2026/84793/2026goty",
+  "https://jp.ign.com/goty2026/84791/2026goty",
+  "https://jp.ign.com/goty2026/84789/2026goty",
+  "https://jp.ign.com/goty2026/84787/2026-top-10",
+  "https://jp.ign.com/goty2026/84784/ign-japangotygta6ign-japan-2026",
   "https://jp.ign.com/grand-theft-auto-vi/84785/gta-6-is-ngta6gta5othing-like-gta-5-and-i-love-it-for-that",
   "https://jp.ign.com/grand-theft-auto-vi/84755/gta-6-11-more-things-you-didnt-know-you-could-do",
   "https://jp.ign.com/grand-theft-auto-vi/84783/gotygta6",
@@ -1369,6 +1386,8 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/14/192683.html",
+  "https://www.inside-games.jp/article/2026/12/14/192682.html",
   "https://www.inside-games.jp/article/2026/12/14/192681.html",
   "https://www.inside-games.jp/article/2026/12/14/192680.html",
   "https://www.inside-games.jp/article/2026/12/14/192679.html",
@@ -1630,6 +1649,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97333",
   "https://dengekionline.com/article/202612/97361",
   "https://dengekionline.com/article/202612/97358",
   "https://dengekionline.com/article/202612/97360",
@@ -2036,6 +2056,7 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612140056/",
   "https://www.gamer.ne.jp/news/202612140055/",
   "https://www.gamer.ne.jp/news/202612140054/",
   "https://www.gamer.ne.jp/news/202612140053/",
