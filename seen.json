@@ -401,6 +401,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261214d",
   "https://news.denfaminicogamer.jp/news/261214f",
   "https://news.denfaminicogamer.jp/news/261214c",
   "https://news.denfaminicogamer.jp/news/261214b",
@@ -791,6 +792,9 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2164416.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/kikaku/2164404.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2164375.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/event/2164304.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2164219.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2163451.html?ref=rss",
@@ -1044,6 +1048,11 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436727",
+  "https://gamebiz.jp/news/436726",
+  "https://gamebiz.jp/news/436724",
+  "https://gamebiz.jp/news/436725",
+  "https://gamebiz.jp/news/436514",
   "https://gamebiz.jp/news/436723",
   "https://gamebiz.jp/news/436144",
   "https://gamebiz.jp/news/436722",
@@ -1188,6 +1197,8 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/14/192627.html",
+  "https://www.inside-games.jp/article/2026/12/14/192626.html",
   "https://www.inside-games.jp/article/2026/12/14/192625.html",
   "https://www.inside-games.jp/article/2026/12/14/192624.html",
   "https://www.inside-games.jp/article/2026/12/14/192623.html",
@@ -1393,6 +1404,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97273",
   "https://dengekionline.com/article/202612/96696",
   "https://dengekionline.com/article/202612/97257",
   "https://dengekionline.com/article/202612/97261",
