@@ -14,7 +14,9 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin
 
 import feedparser
 import requests
@@ -123,6 +125,49 @@ def parse_news_sitemap(content: bytes) -> list:
 PARSERS = {"rss": parse_rss, "news_sitemap": parse_news_sitemap}
 
 
+class _OgImageParser(HTMLParser):
+    """Finds <meta property="og:image" content="..."> (falls back to twitter:image)."""
+
+    def __init__(self):
+        super().__init__()
+        self.og = None
+        self.twitter = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag != "meta":
+            return
+        a = {k.lower(): (v or "") for k, v in attrs}
+        key = (a.get("property") or a.get("name") or "").lower()
+        content = a.get("content", "").strip()
+        if not content:
+            return
+        if key in ("og:image", "og:image:url", "og:image:secure_url") and not self.og:
+            self.og = content
+        elif key in ("twitter:image", "twitter:image:src") and not self.twitter:
+            self.twitter = content
+
+
+def fetch_thumbnail(article_url: str) -> str | None:
+    """Return the article's og:image URL, or None. Failures only mean "no thumbnail"."""
+    if not article_url:
+        return None
+    try:
+        r = requests.get(article_url, headers={"User-Agent": USER_AGENT}, timeout=15, stream=True)
+        r.raise_for_status()
+        raw = r.raw.read(512 * 1024, decode_content=True)  # og tags live in <head>; skip the rest
+        r.close()
+        parser = _OgImageParser()
+        parser.feed(raw.decode(r.encoding or "utf-8", errors="replace"))
+        url = parser.og or parser.twitter
+        if not url:
+            return None
+        url = urljoin(article_url, html.unescape(url))
+        return url if url.startswith(("http://", "https://")) else None
+    except Exception as e:
+        print(f"  thumbnail failed for {article_url}: {e}", file=sys.stderr)
+        return None
+
+
 def build_embed(feed: dict, article: dict) -> dict:
     embed = {
         "title": (article["title"] or "(no title)")[:256],
@@ -134,6 +179,8 @@ def build_embed(feed: dict, article: dict) -> dict:
         embed["description"] = article["summary"]
     if article["published"]:
         embed["timestamp"] = article["published"].isoformat()
+    if article.get("thumbnail"):
+        embed["thumbnail"] = {"url": article["thumbnail"]}  # small image at the top right
     return embed
 
 
@@ -187,9 +234,11 @@ def main() -> int:
         try:
             # One message per article, so each article can get its own reactions.
             for a in new_articles:
+                a["thumbnail"] = fetch_thumbnail(a["link"])
                 embed = build_embed(feed, a)
                 if DRY_RUN:
                     print(f"  DRY_RUN: {embed['title']} {embed['url']}")
+                    print(f"    thumbnail: {a['thumbnail']}")
                 else:
                     post(webhook_url, [embed])
                 posted.append(a)
