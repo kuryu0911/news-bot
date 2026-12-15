@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/041/G104106/20261215046/",
   "https://www.4gamer.net/games/486/G048642/20261215044/",
   "https://www.4gamer.net/games/067/G106734/20261215040/",
   "https://www.4gamer.net/games/017/G101791/20261215038/",
@@ -526,6 +527,8 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/2612153m",
+  "https://news.denfaminicogamer.jp/news/2612153o",
   "https://news.denfaminicogamer.jp/news/2612153n",
   "https://news.denfaminicogamer.jp/news/2612153l",
   "https://news.denfaminicogamer.jp/news/2612153k",
@@ -753,6 +756,8 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97498",
+  "https://www.famitsu.com/article/202612/97499",
   "https://www.famitsu.com/article/202612/97486",
   "https://www.famitsu.com/article/202612/97438",
   "https://www.famitsu.com/article/202612/97492",
@@ -1183,6 +1188,9 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/15/176178.html",
+  "http://www.gamespark.jp/article/2026/12/15/176177.html",
+  "http://www.gamespark.jp/article/2026/12/15/176176.html",
   "http://www.gamespark.jp/article/2026/12/15/176175.html",
   "http://www.gamespark.jp/article/2026/12/15/176174.html",
   "http://www.gamespark.jp/article/2026/12/15/176173.html",
@@ -1439,6 +1447,8 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436834",
+  "https://gamebiz.jp/news/436833",
   "https://gamebiz.jp/news/436832",
   "https://gamebiz.jp/news/436831",
   "https://gamebiz.jp/news/436830",
@@ -2059,6 +2069,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97497",
   "https://dengekionline.com/article/202612/97469",
   "https://dengekionline.com/article/202612/97494",
   "https://dengekionline.com/article/202612/97487",
