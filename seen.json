@@ -1,5 +1,7 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/026/G102652/20261215028/",
+  "https://www.4gamer.net/games/863/G086399/20261215031/",
   "https://www.4gamer.net/games/991/G999106/20261215029/",
   "https://www.4gamer.net/games/061/G106100/20261215025/",
   "https://www.4gamer.net/games/238/G023898/20261215027/",
@@ -514,6 +516,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/2612153c",
   "https://news.denfaminicogamer.jp/news/2612153b",
   "https://news.denfaminicogamer.jp/news/2612152x",
   "https://news.denfaminicogamer.jp/news/2612153a",
@@ -730,6 +733,8 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97479",
+  "https://www.famitsu.com/article/202612/97145",
   "https://www.famitsu.com/article/202612/97477",
   "https://www.famitsu.com/article/202612/97327",
   "https://www.famitsu.com/article/202612/97126",
@@ -1147,6 +1152,8 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/15/176164.html",
+  "http://www.gamespark.jp/article/2026/12/15/176163.html",
   "http://www.gamespark.jp/article/2026/12/15/176162.html",
   "http://www.gamespark.jp/article/2026/12/15/176161.html",
   "http://www.gamespark.jp/article/2026/12/15/176160.html",
@@ -1390,6 +1397,7 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436830",
   "https://gamebiz.jp/news/436811",
   "https://gamebiz.jp/news/436829",
   "https://gamebiz.jp/news/436828",
@@ -1585,6 +1593,9 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/armored-core-prisoners-vigil/84813/armored-core-prisoners-vigil",
+  "https://jp.ign.com/armored-core-prisoners-vigil/84812/armored-core-prisoners-vigil",
+  "https://jp.ign.com/armored-core-prisoners-vigil/84775/2027the-game-awards-2026",
   "https://jp.ign.com/gaming-device/84806/43v4k43e770samazon28",
   "https://jp.ign.com/final-fantasy-vii-remake-part-3/84816/vii-pc-gta6250gb",
   "https://jp.ign.com/the-witcher-4-polaris/84817/ff7-revelation-pc-specs-confirm-its-bigger-than-gta-6-in-storage-ign-daily-fix",
@@ -1661,6 +1672,10 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/15/192745.html",
+  "https://www.inside-games.jp/article/2026/12/15/192744.html",
+  "https://www.inside-games.jp/article/2026/12/15/192743.html",
+  "https://www.inside-games.jp/article/2026/12/15/192742.html",
   "https://www.inside-games.jp/article/2026/12/15/192741.html",
   "https://www.inside-games.jp/article/2026/12/15/192740.html",
   "https://www.inside-games.jp/article/2026/12/15/192739.html",
@@ -1982,6 +1997,12 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97480",
+  "https://dengekionline.com/article/202612/97311",
+  "https://dengekionline.com/article/202612/96467",
+  "https://dengekionline.com/article/202612/97466",
+  "https://dengekionline.com/article/202612/97458",
+  "https://dengekionline.com/article/202612/97470",
   "https://dengekionline.com/article/202612/97309",
   "https://dengekionline.com/article/202612/97234",
   "https://dengekionline.com/article/202612/97474",
@@ -2461,6 +2482,11 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612150063/",
+  "https://www.gamer.ne.jp/news/202612150062/",
+  "https://www.gamer.ne.jp/news/202612150061/",
+  "https://www.gamer.ne.jp/news/202612150060/",
+  "https://www.gamer.ne.jp/news/202612150059/",
   "https://www.gamer.ne.jp/news/202612150057/",
   "https://www.gamer.ne.jp/news/202612150056/",
   "https://www.gamer.ne.jp/news/202612150055/",
