@@ -467,6 +467,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261215n",
   "https://news.denfaminicogamer.jp/news/261215m",
   "https://news.denfaminicogamer.jp/news/261215l",
   "https://news.denfaminicogamer.jp/news/261215j",
@@ -1023,6 +1024,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/15/176137.html",
   "http://www.gamespark.jp/article/2026/12/15/176136.html",
   "http://www.gamespark.jp/article/2026/12/15/176135.html",
   "http://www.gamespark.jp/article/2026/12/15/176134.html",
@@ -1240,6 +1242,7 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436774",
   "https://gamebiz.jp/news/436773",
   "https://gamebiz.jp/news/436772",
   "https://gamebiz.jp/news/436771",
@@ -1451,6 +1454,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/15/192694.html",
   "https://www.inside-games.jp/article/2026/12/15/192693.html",
   "https://www.inside-games.jp/article/2026/12/15/192692.html",
   "https://www.inside-games.jp/article/2026/12/15/192691.html",
@@ -1724,6 +1728,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97367",
   "https://dengekionline.com/article/202612/97393",
   "https://dengekionline.com/article/202612/97392",
   "https://dengekionline.com/article/202612/96585",
@@ -2065,6 +2070,8 @@
   "https://dengekionline.com/article/202612/96727"
  ],
  "https://cgworld.jp/atom.xml": [
+  "tag:cgworld.jp,2026:/regular//2.21709",
+  "tag:cgworld.jp,2026:/flashnews//35.21730",
   "tag:cgworld.jp,2026:/special-feature//36.20923",
   "tag:cgworld.jp,2026:/flashnews//35.21729",
   "tag:cgworld.jp,2026:/flashnews//35.21715",
