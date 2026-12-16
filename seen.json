@@ -1,5 +1,8 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/673/G067381/20261216015/",
+  "https://www.4gamer.net/games/918/G091829/20261216013/",
+  "https://www.4gamer.net/games/040/G104048/20261216011/",
   "https://www.4gamer.net/games/486/G048621/20261215033/",
   "https://www.4gamer.net/games/042/G104263/20261216012/",
   "https://www.4gamer.net/games/512/G051239/20261216010/",
@@ -324,6 +327,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=485256",
   "https://automaton-media.com/?p=485221",
   "https://automaton-media.com/?p=485213",
   "https://automaton-media.com/?p=485204",
@@ -552,6 +556,8 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/2612162c",
+  "https://news.denfaminicogamer.jp/news/261216v",
   "https://news.denfaminicogamer.jp/news/261216w",
   "https://news.denfaminicogamer.jp/interview/261216r",
   "https://news.denfaminicogamer.jp/kikakuthetower/261216a",
@@ -805,6 +811,7 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97534",
   "https://www.famitsu.com/article/202612/97537",
   "https://www.famitsu.com/article/202612/97536",
   "https://www.famitsu.com/article/202612/95780",
@@ -1543,6 +1550,8 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436863",
+  "https://gamebiz.jp/news/436865",
   "https://gamebiz.jp/news/436864",
   "https://gamebiz.jp/news/436860",
   "https://gamebiz.jp/news/436862",
@@ -1770,6 +1779,8 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/star-wars-knights-of-the-old-republic-remake/84809/star-wars-kotor",
+  "https://jp.ign.com/star-wars-knights-of-the-old-republic-remake/84810/star-wars-knights-of-the-old-republic",
   "https://jp.ign.com/gaming-device/84821/arxrrayneo-gtamazon24",
   "https://jp.ign.com/elden-ring/84822/elden-ringxbox-armored-core-vidark-souls-iii",
   "https://jp.ign.com/gamer-1/84818/513-gamer",
@@ -1853,6 +1864,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/16/192782.html",
   "https://www.inside-games.jp/article/2026/12/16/192781.html",
   "https://www.inside-games.jp/article/2026/12/16/192780.html",
   "https://www.inside-games.jp/article/2026/12/16/192779.html",
@@ -2214,6 +2226,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97544",
   "https://dengekionline.com/article/202612/97541",
   "https://dengekionline.com/article/202612/97372",
   "https://dengekionline.com/article/202612/97530",
@@ -2742,6 +2755,12 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612160025/",
+  "https://www.gamer.ne.jp/news/202612160024/",
+  "https://www.gamer.ne.jp/news/202612160023/",
+  "https://www.gamer.ne.jp/news/202612160022/",
+  "https://www.gamer.ne.jp/news/202612160021/",
+  "https://www.gamer.ne.jp/news/202612160019/",
   "https://www.gamer.ne.jp/news/202612160020/",
   "https://www.gamer.ne.jp/news/202612160017/",
   "https://www.gamer.ne.jp/news/202612160018/",
