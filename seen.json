@@ -1,5 +1,7 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/999/G999903/20261216007/",
+  "https://www.4gamer.net/games/028/G102896/20261216006/",
   "https://www.4gamer.net/games/999/G999903/20261216005/",
   "https://www.4gamer.net/games/026/G002654/20261215039/",
   "https://www.4gamer.net/games/024/G102448/20261204006/",
@@ -315,6 +317,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=485213",
   "https://automaton-media.com/?p=485204",
   "https://automaton-media.com/?p=485175",
   "https://automaton-media.com/?p=485165",
@@ -781,6 +784,7 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97529",
   "https://www.famitsu.com/article/202612/97527",
   "https://www.famitsu.com/article/202612/97232",
   "https://www.famitsu.com/article/202612/97231",
@@ -1106,6 +1110,8 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2165173.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2165169.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165165.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165157.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165158.html?ref=rss",
@@ -1498,6 +1504,10 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436851",
+  "https://gamebiz.jp/news/436852",
+  "https://gamebiz.jp/news/436849",
+  "https://gamebiz.jp/news/436850",
   "https://gamebiz.jp/news/436848",
   "https://gamebiz.jp/news/436847",
   "https://gamebiz.jp/news/436846",
@@ -1712,6 +1722,7 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/elden-ring/84822/elden-ringxbox-armored-core-vidark-souls-iii",
   "https://jp.ign.com/gamer-1/84818/513-gamer",
   "https://jp.ign.com/shaberisugi-gamer/84815/513-gamer",
   "https://jp.ign.com/armored-core-prisoners-vigil/84813/armored-core-prisoners-vigil",
@@ -1793,6 +1804,9 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/16/192773.html",
+  "https://www.inside-games.jp/article/2026/12/16/192772.html",
+  "https://www.inside-games.jp/article/2026/12/16/192771.html",
   "https://www.inside-games.jp/article/2026/12/16/192770.html",
   "https://www.inside-games.jp/article/2026/12/16/192769.html",
   "https://www.inside-games.jp/article/2026/12/16/192768.html",
@@ -2143,6 +2157,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97324",
   "https://dengekionline.com/article/202612/90236",
   "https://dengekionline.com/article/202612/96701",
   "https://dengekionline.com/article/202612/97526",
@@ -2660,6 +2675,8 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612160008/",
+  "https://www.gamer.ne.jp/news/202612160007/",
   "https://www.gamer.ne.jp/news/202612160006/",
   "https://www.gamer.ne.jp/news/202612160002/",
   "https://www.gamer.ne.jp/news/202612160001/",
