@@ -1147,6 +1147,7 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2165294.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165207.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165215.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/preview/2164831.html?ref=rss",
@@ -1278,6 +1279,8 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/16/176193.html",
+  "http://www.gamespark.jp/article/2026/12/16/176192.html",
   "http://www.gamespark.jp/article/2026/12/16/176191.html",
   "http://www.gamespark.jp/article/2026/12/16/176190.html",
   "http://www.gamespark.jp/article/2026/12/16/176189.html",
@@ -1550,6 +1553,7 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436866",
   "https://gamebiz.jp/news/436863",
   "https://gamebiz.jp/news/436865",
   "https://gamebiz.jp/news/436864",
@@ -1779,6 +1783,8 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/project-century-rgg/84824/stranger-than-heaven-screenshots",
+  "https://jp.ign.com/project-century-rgg/84823/stranger-than-heaven",
   "https://jp.ign.com/star-wars-knights-of-the-old-republic-remake/84809/star-wars-kotor",
   "https://jp.ign.com/star-wars-knights-of-the-old-republic-remake/84810/star-wars-knights-of-the-old-republic",
   "https://jp.ign.com/gaming-device/84821/arxrrayneo-gtamazon24",
@@ -2226,6 +2232,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97546",
   "https://dengekionline.com/article/202612/97544",
   "https://dengekionline.com/article/202612/97541",
   "https://dengekionline.com/article/202612/97372",
@@ -2755,6 +2762,9 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612160028/",
+  "https://www.gamer.ne.jp/news/202612160027/",
+  "https://www.gamer.ne.jp/news/202612160026/",
   "https://www.gamer.ne.jp/news/202612160025/",
   "https://www.gamer.ne.jp/news/202612160024/",
   "https://www.gamer.ne.jp/news/202612160023/",
