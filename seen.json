@@ -392,6 +392,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=485583",
   "https://automaton-media.com/?p=485573",
   "https://automaton-media.com/?p=485559",
   "https://automaton-media.com/?p=485548",
@@ -664,6 +665,9 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/2612172c",
+  "https://news.denfaminicogamer.jp/news/2612172f",
+  "https://news.denfaminicogamer.jp/news/261217x",
   "https://news.denfaminicogamer.jp/news/2612172a",
   "https://news.denfaminicogamer.jp/news/2612172d",
   "https://news.denfaminicogamer.jp/news/261217y",
@@ -969,6 +973,7 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97678",
   "https://www.famitsu.com/article/202612/97721",
   "https://www.famitsu.com/article/202612/97705",
   "https://www.famitsu.com/article/202612/97689",
@@ -1538,6 +1543,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/17/176241.html",
   "http://www.gamespark.jp/article/2026/12/17/176240.html",
   "http://www.gamespark.jp/article/2026/12/17/176239.html",
   "http://www.gamespark.jp/article/2026/12/17/176238.html",
@@ -1859,6 +1865,8 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436927",
+  "https://gamebiz.jp/news/436926",
   "https://gamebiz.jp/news/436925",
   "https://gamebiz.jp/news/436924",
   "https://gamebiz.jp/news/436923",
@@ -2147,6 +2155,7 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/grand-theft-auto-vi/84838/2027gta6",
   "https://jp.ign.com/games/84832/armored-core-elden-ring",
   "https://jp.ign.com/gaming-device/84836/jblusb-type-ctune-305camazon9",
   "https://jp.ign.com/cyberpunk-2077-console/84829/viture-luma-cyber-ultra-xrar-2",
@@ -2241,6 +2250,9 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/17/192866.html",
+  "https://www.inside-games.jp/article/2026/12/17/192865.html",
+  "https://www.inside-games.jp/article/2026/12/17/192864.html",
   "https://www.inside-games.jp/article/2026/12/17/192863.html",
   "https://www.inside-games.jp/article/2026/12/17/192862.html",
   "https://www.inside-games.jp/article/2026/12/17/192861.html",
@@ -2684,6 +2696,9 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97719",
+  "https://dengekionline.com/article/202612/97717",
+  "https://dengekionline.com/article/202612/97716",
   "https://dengekionline.com/article/202612/97712",
   "https://dengekionline.com/article/202612/97695",
   "https://dengekionline.com/article/202612/97707",
@@ -3180,10 +3195,7 @@
   "https://dengekionline.com/article/202612/96713",
   "https://dengekionline.com/article/202612/96732",
   "https://dengekionline.com/article/202612/96709",
-  "https://dengekionline.com/article/202612/96779",
-  "https://dengekionline.com/article/202612/96785",
-  "https://dengekionline.com/article/202612/89870",
-  "https://dengekionline.com/article/202612/96783"
+  "https://dengekionline.com/article/202612/96779"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21748",
@@ -3286,6 +3298,7 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612170048/",
   "https://www.gamer.ne.jp/news/202612170046/",
   "https://www.gamer.ne.jp/news/202612170045/",
   "https://www.gamer.ne.jp/news/202612170043/",
