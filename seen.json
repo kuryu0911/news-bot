@@ -366,6 +366,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=485426",
   "https://automaton-media.com/?p=485385",
   "https://automaton-media.com/?p=485414",
   "https://automaton-media.com/?p=485406",
@@ -909,6 +910,8 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97593",
+  "https://www.famitsu.com/article/202612/97597",
   "https://www.famitsu.com/article/202612/97657",
   "https://www.famitsu.com/article/202612/97635",
   "https://www.famitsu.com/article/202612/97272",
@@ -1286,6 +1289,7 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2165498.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165438.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165064.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165452.html?ref=rss",
@@ -1437,6 +1441,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/17/176229.html",
   "http://www.gamespark.jp/article/2026/12/17/176228.html",
   "http://www.gamespark.jp/article/2026/12/17/176227.html",
   "http://www.gamespark.jp/article/2026/12/17/176226.html",
@@ -1746,6 +1751,13 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436901",
+  "https://gamebiz.jp/news/436900",
+  "https://gamebiz.jp/news/436899",
+  "https://gamebiz.jp/news/436898",
+  "https://gamebiz.jp/news/436897",
+  "https://gamebiz.jp/news/436896",
+  "https://gamebiz.jp/news/436780",
   "https://gamebiz.jp/news/436895",
   "https://gamebiz.jp/news/436894",
   "https://gamebiz.jp/news/436893",
@@ -2003,6 +2015,8 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/cyberpunk-2077-console/84829/viture-luma-cyber-ultra-xrar-2",
+  "https://jp.ign.com/cyberpunk-2077-console/84827/2xrar",
   "https://jp.ign.com/shaberisugi-gamer/84819/12162026",
   "https://jp.ign.com/bangumi/84820/12162026",
   "https://jp.ign.com/gaming-device/84500/ssdssd-put500u3-bn500gbamazon10",
@@ -2093,6 +2107,9 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/17/192830.html",
+  "https://www.inside-games.jp/article/2026/12/17/192829.html",
+  "https://www.inside-games.jp/article/2026/12/17/192828.html",
   "https://www.inside-games.jp/article/2026/12/17/192827.html",
   "https://www.inside-games.jp/article/2026/12/17/192826.html",
   "https://www.inside-games.jp/article/2026/12/17/192825.html",
@@ -2500,6 +2517,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97616",
   "https://dengekionline.com/article/202612/97622",
   "https://dengekionline.com/article/202612/97386",
   "https://dengekionline.com/article/202612/97649",
