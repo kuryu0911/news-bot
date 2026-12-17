@@ -1,5 +1,7 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/939/G093968/20261217031/",
+  "https://www.4gamer.net/games/068/G106817/20261217035/",
   "https://www.4gamer.net/games/043/G104316/20261217034/",
   "https://www.4gamer.net/games/649/G064915/20261217026/",
   "https://www.4gamer.net/games/635/G063504/20261217030/",
@@ -674,6 +676,8 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/2612172b",
+  "https://news.denfaminicogamer.jp/news/2612172g",
   "https://news.denfaminicogamer.jp/news/2612172i",
   "https://news.denfaminicogamer.jp/news/2612172e",
   "https://news.denfaminicogamer.jp/news/261217v",
@@ -1395,6 +1399,7 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2165784.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165757.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/kikaku/2165670.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/interview/2164890.html?ref=rss",
@@ -1564,6 +1569,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/17/176245.html",
   "http://www.gamespark.jp/article/2026/12/17/176244.html",
   "http://www.gamespark.jp/article/2026/12/17/176243.html",
   "http://www.gamespark.jp/article/2026/12/17/176242.html",
@@ -2280,6 +2286,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/17/192876.html",
   "https://www.inside-games.jp/article/2026/12/17/192875.html",
   "https://www.inside-games.jp/article/2026/12/17/192874.html",
   "https://www.inside-games.jp/article/2026/12/17/192873.html",
@@ -3337,6 +3344,8 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612170040/",
+  "https://www.gamer.ne.jp/news/202612170014/",
   "https://www.gamer.ne.jp/news/202612170052/",
   "https://www.gamer.ne.jp/news/202612170051/",
   "https://www.gamer.ne.jp/news/202612170050/",
