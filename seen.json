@@ -1,5 +1,8 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/649/G064915/20261217026/",
+  "https://www.4gamer.net/games/635/G063504/20261217030/",
+  "https://www.4gamer.net/games/999/G999902/20261217032/",
   "https://www.4gamer.net/games/067/G106799/20261217027/",
   "https://www.4gamer.net/games/709/G070952/20261217028/",
   "https://www.4gamer.net/games/282/G028236/20261217029/",
@@ -392,6 +395,8 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=485575",
+  "https://automaton-media.com/?p=485598",
   "https://automaton-media.com/?p=485583",
   "https://automaton-media.com/?p=485573",
   "https://automaton-media.com/?p=485559",
@@ -595,6 +600,7 @@
   "https://automaton-media.com/?p=483603"
  ],
  "https://gamemakers.jp/feed/": [
+  "https://gamemakers.jp/?p=154422",
   "https://gamemakers.jp/?p=154411",
   "https://gamemakers.jp/?p=154371",
   "https://gamemakers.jp/?p=154340",
@@ -665,6 +671,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261217v",
   "https://news.denfaminicogamer.jp/news/2612172c",
   "https://news.denfaminicogamer.jp/news/2612172f",
   "https://news.denfaminicogamer.jp/news/261217x",
@@ -973,6 +980,9 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97700",
+  "https://www.famitsu.com/article/202612/97694",
+  "https://www.famitsu.com/article/202612/97692",
   "https://www.famitsu.com/article/202612/97678",
   "https://www.famitsu.com/article/202612/97721",
   "https://www.famitsu.com/article/202612/97705",
@@ -1543,6 +1553,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/17/176242.html",
   "http://www.gamespark.jp/article/2026/12/17/176241.html",
   "http://www.gamespark.jp/article/2026/12/17/176240.html",
   "http://www.gamespark.jp/article/2026/12/17/176239.html",
@@ -1865,6 +1876,8 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436929",
+  "https://gamebiz.jp/news/436928",
   "https://gamebiz.jp/news/436927",
   "https://gamebiz.jp/news/436926",
   "https://gamebiz.jp/news/436925",
@@ -2155,6 +2168,7 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/gaming-device/83681/ie-300amazon46",
   "https://jp.ign.com/grand-theft-auto-vi/84838/2027gta6",
   "https://jp.ign.com/games/84832/armored-core-elden-ring",
   "https://jp.ign.com/gaming-device/84836/jblusb-type-ctune-305camazon9",
@@ -2250,6 +2264,9 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/17/192869.html",
+  "https://www.inside-games.jp/article/2026/12/17/192868.html",
+  "https://www.inside-games.jp/article/2026/12/17/192867.html",
   "https://www.inside-games.jp/article/2026/12/17/192866.html",
   "https://www.inside-games.jp/article/2026/12/17/192865.html",
   "https://www.inside-games.jp/article/2026/12/17/192864.html",
@@ -3298,6 +3315,10 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612170047/",
+  "https://www.gamer.ne.jp/news/202612170044/",
+  "https://www.gamer.ne.jp/news/202612170042/",
+  "https://www.gamer.ne.jp/news/202612170038/",
   "https://www.gamer.ne.jp/news/202612170048/",
   "https://www.gamer.ne.jp/news/202612170046/",
   "https://www.gamer.ne.jp/news/202612170045/",
