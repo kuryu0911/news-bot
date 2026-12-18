@@ -1,5 +1,7 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/068/G106835/20261218012/",
+  "https://www.4gamer.net/games/626/G062616/20261218013/",
   "https://www.4gamer.net/games/423/G042335/20261218010/",
   "https://www.4gamer.net/games/045/G104569/20261218009/",
   "https://www.4gamer.net/games/068/G106829/20261218005/",
@@ -738,6 +740,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261218t",
   "https://news.denfaminicogamer.jp/news/261218s",
   "https://news.denfaminicogamer.jp/kikakuthetower/261218m",
   "https://news.denfaminicogamer.jp/news/2612182k",
@@ -1090,6 +1093,8 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97824",
+  "https://www.famitsu.com/article/202612/97821",
   "https://www.famitsu.com/article/202612/97815",
   "https://www.famitsu.com/article/202612/97810",
   "https://www.famitsu.com/article/202612/97758",
@@ -1536,6 +1541,7 @@
   "https://www.famitsu.com/article/202612/96639"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2166029.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/kikaku/2162602.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2166002.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165998.html?ref=rss",
@@ -1731,6 +1737,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/18/176281.html",
   "http://www.gamespark.jp/article/2026/12/18/176280.html",
   "http://www.gamespark.jp/article/2026/12/18/176279.html",
   "http://www.gamespark.jp/article/2026/12/18/176278.html",
@@ -2419,6 +2426,8 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/maverick-games-open-world-driving-project/84856/clutchforza-horizon007",
+  "https://jp.ign.com/maverick-games-open-world-driving-project/84857/clutch-december-2026-screenshots",
   "https://jp.ign.com/the-duskbloods/84849/the-duskbloodsnightreignpvpve",
   "https://jp.ign.com/playstation-6/84845/ps6-ceops5",
   "https://jp.ign.com/roblox/84837/roblox",
@@ -2518,6 +2527,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/18/192920.html",
   "https://www.inside-games.jp/article/2026/12/18/192919.html",
   "https://www.inside-games.jp/article/2026/12/18/192918.html",
   "https://www.inside-games.jp/article/2026/12/18/192917.html",
@@ -3017,6 +3027,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97825",
   "https://dengekionline.com/article/202612/97828",
   "https://dengekionline.com/article/202612/97822",
   "https://dengekionline.com/article/202612/97826",
@@ -3515,8 +3526,7 @@
   "https://dengekionline.com/article/202612/96994",
   "https://dengekionline.com/article/202612/96993",
   "https://dengekionline.com/article/202612/96972",
-  "https://dengekionline.com/article/202612/96492",
-  "https://dengekionline.com/article/202612/96987"
+  "https://dengekionline.com/article/202612/96492"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21751",
@@ -3626,6 +3636,8 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612180036/",
+  "https://www.gamer.ne.jp/news/202612180034/",
   "https://www.gamer.ne.jp/news/202612180033/",
   "https://www.gamer.ne.jp/news/202612180032/",
   "https://www.gamer.ne.jp/news/202612180031/",
