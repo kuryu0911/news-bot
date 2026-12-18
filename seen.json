@@ -1,5 +1,8 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/985/G098509/20261219003/",
+  "https://www.4gamer.net/games/068/G106860/20261219002/",
+  "https://www.4gamer.net/games/917/G091773/20261219001/",
   "https://www.4gamer.net/games/068/G106859/20261218063/",
   "https://www.4gamer.net/games/991/G999102/20261218062/",
   "https://www.4gamer.net/games/018/G101880/20261218061/",
@@ -480,6 +483,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=486025",
   "https://automaton-media.com/?p=486019",
   "https://automaton-media.com/?p=485995",
   "https://automaton-media.com/?p=485982",
@@ -798,6 +802,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/2612192q",
   "https://news.denfaminicogamer.jp/news/2612182r",
   "https://news.denfaminicogamer.jp/news/2612182o",
   "https://news.denfaminicogamer.jp/news/2612182n",
@@ -1168,6 +1173,7 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97910",
   "https://www.famitsu.com/article/202612/97394",
   "https://www.famitsu.com/article/202612/97395",
   "https://www.famitsu.com/article/202612/97909",
@@ -1852,6 +1858,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/19/176315.html",
   "http://www.gamespark.jp/article/2026/12/19/176314.html",
   "http://www.gamespark.jp/article/2026/12/19/176313.html",
   "http://www.gamespark.jp/article/2026/12/18/176312.html",
@@ -2703,6 +2710,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/19/192966.html",
   "https://www.inside-games.jp/article/2026/12/19/192965.html",
   "https://www.inside-games.jp/article/2026/12/19/192964.html",
   "https://www.inside-games.jp/article/2026/12/19/192963.html",
@@ -3201,10 +3209,10 @@
   "https://www.inside-games.jp/article/2026/12/11/192470.html",
   "https://www.inside-games.jp/article/2026/12/11/192469.html",
   "https://www.inside-games.jp/article/2026/12/11/192468.html",
-  "https://www.inside-games.jp/article/2026/12/11/192467.html",
-  "https://www.inside-games.jp/article/2026/12/11/192466.html"
+  "https://www.inside-games.jp/article/2026/12/11/192467.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97911",
   "https://dengekionline.com/article/202612/97906",
   "https://dengekionline.com/article/202612/97908",
   "https://dengekionline.com/article/202612/97901",
@@ -3703,8 +3711,7 @@
   "https://dengekionline.com/article/202612/97042",
   "https://dengekionline.com/article/202612/97044",
   "https://dengekionline.com/article/202612/97021",
-  "https://dengekionline.com/article/202612/96978",
-  "https://dengekionline.com/article/202612/97037"
+  "https://dengekionline.com/article/202612/96978"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21751",
@@ -3744,6 +3751,7 @@
   "tag:cgworld.jp,2026:/regular//2.21662"
  ],
  "https://www.gamedeveloper.com/rss.xml": [
+  "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
   "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
   "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
   "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
