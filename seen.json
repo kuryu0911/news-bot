@@ -421,6 +421,7 @@
   "https://www.4gamer.net/games/004/G100472/20261209020/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=485802",
   "https://automaton-media.com/?p=485781",
   "https://automaton-media.com/?p=485774",
   "https://automaton-media.com/?p=485757",
@@ -637,6 +638,7 @@
   "https://automaton-media.com/?p=483603"
  ],
  "https://gamemakers.jp/feed/": [
+  "https://gamemakers.jp/?p=154515",
   "https://gamemakers.jp/?p=154537",
   "https://gamemakers.jp/?p=154355",
   "https://gamemakers.jp/?p=154451",
@@ -713,6 +715,8 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261218l",
+  "https://news.denfaminicogamer.jp/news/261218i",
   "https://news.denfaminicogamer.jp/news/261218f",
   "https://news.denfaminicogamer.jp/news/261218c",
   "https://news.denfaminicogamer.jp/news/261218d",
@@ -1664,6 +1668,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/18/176270.html",
   "http://www.gamespark.jp/article/2026/12/18/176269.html",
   "http://www.gamespark.jp/article/2026/12/18/176268.html",
   "http://www.gamespark.jp/article/2026/12/18/176267.html",
@@ -2014,6 +2019,7 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436944",
   "https://gamebiz.jp/news/436942",
   "https://gamebiz.jp/news/436941",
   "https://gamebiz.jp/news/436940",
@@ -2418,6 +2424,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/18/192901.html",
   "https://www.inside-games.jp/article/2026/12/18/192900.html",
   "https://www.inside-games.jp/article/2026/12/18/192899.html",
   "https://www.inside-games.jp/article/2026/12/18/192898.html",
@@ -3504,6 +3511,9 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612180008/",
+  "https://www.gamer.ne.jp/news/202612180007/",
+  "https://www.gamer.ne.jp/news/202612180006/",
   "https://www.gamer.ne.jp/news/202612180005/",
   "https://www.gamer.ne.jp/news/202612180003/",
   "https://www.gamer.ne.jp/news/202612180002/",
