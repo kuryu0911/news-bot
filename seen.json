@@ -2014,6 +2014,8 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/436942",
+  "https://gamebiz.jp/news/436941",
   "https://gamebiz.jp/news/436940",
   "https://gamebiz.jp/news/436939",
   "https://gamebiz.jp/news/436938",
@@ -2317,6 +2319,7 @@
   "https://gamebiz.jp/news/436632"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/the-duskbloods/84849/the-duskbloodsnightreignpvpve",
   "https://jp.ign.com/playstation-6/84845/ps6-ceops5",
   "https://jp.ign.com/roblox/84837/roblox",
   "https://jp.ign.com/gaming-device/83681/ie-300amazon46",
@@ -2415,6 +2418,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/18/192900.html",
   "https://www.inside-games.jp/article/2026/12/18/192899.html",
   "https://www.inside-games.jp/article/2026/12/18/192898.html",
   "https://www.inside-games.jp/article/2026/12/18/192897.html",
@@ -2894,6 +2898,7 @@
   "https://www.inside-games.jp/article/2026/12/10/192423.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97772",
   "https://dengekionline.com/article/202612/97765",
   "https://dengekionline.com/article/202612/97738",
   "https://dengekionline.com/article/202612/97521",
@@ -3392,8 +3397,7 @@
   "https://dengekionline.com/article/202612/96908",
   "https://dengekionline.com/article/202612/96893",
   "https://dengekionline.com/article/202612/96898",
-  "https://dengekionline.com/article/202612/96370",
-  "https://dengekionline.com/article/202612/96884"
+  "https://dengekionline.com/article/202612/96370"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21748",
