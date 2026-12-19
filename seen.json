@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/519/G051983/20261219012/",
   "https://www.4gamer.net/games/649/G064931/20261219011/",
   "https://www.4gamer.net/games/983/G098383/20261219004/",
   "https://www.4gamer.net/games/068/G106861/20261219010/",
@@ -1729,6 +1730,8 @@
   "https://www.famitsu.com/article/202612/96703"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2166324.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166323.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/kikaku/2166321.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2166322.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2166320.html?ref=rss",
@@ -3320,6 +3323,7 @@
   "https://www.inside-games.jp/article/2026/12/11/192500.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/97955",
   "https://dengekionline.com/article/202612/97957",
   "https://dengekionline.com/article/202612/97961",
   "https://dengekionline.com/article/202612/97872",
@@ -3818,8 +3822,7 @@
   "https://dengekionline.com/article/202612/96157",
   "https://dengekionline.com/article/202612/95526",
   "https://dengekionline.com/article/202612/96633",
-  "https://dengekionline.com/article/202612/96920",
-  "https://dengekionline.com/article/202612/97140"
+  "https://dengekionline.com/article/202612/96920"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21751",
@@ -3934,6 +3937,9 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612190032/",
+  "https://www.gamer.ne.jp/news/202612190029/",
+  "https://www.gamer.ne.jp/news/202612190033/",
   "https://www.gamer.ne.jp/news/202612190031/",
   "https://www.gamer.ne.jp/news/202612190030/",
   "https://www.gamer.ne.jp/news/202612190028/",
