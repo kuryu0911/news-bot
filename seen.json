@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/867/G086701/20261220004/",
   "https://www.4gamer.net/games/067/G106788/20261217003/",
   "https://www.4gamer.net/games/905/G090534/20261217053/",
   "https://www.4gamer.net/games/848/G084842/20261220001/",
@@ -498,8 +499,7 @@
   "https://www.4gamer.net/games/345/G034579/20261209022/",
   "https://www.4gamer.net/games/065/G106546/20261209021/",
   "https://www.4gamer.net/games/065/G106517/20261209012/",
-  "https://www.4gamer.net/games/010/G101061/20261209019/",
-  "https://www.4gamer.net/games/004/G100472/20261209020/"
+  "https://www.4gamer.net/games/010/G101061/20261209019/"
  ],
  "https://automaton-media.com/feed/": [
   "https://automaton-media.com/?p=486203",
@@ -844,6 +844,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261220z",
   "https://news.denfaminicogamer.jp/news/261220x",
   "https://news.denfaminicogamer.jp/news/261220w",
   "https://news.denfaminicogamer.jp/news/261220v",
@@ -1267,6 +1268,7 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/97331",
   "https://www.famitsu.com/article/202612/98065",
   "https://www.famitsu.com/article/202612/98059",
   "https://www.famitsu.com/article/202612/98056",
@@ -1765,10 +1767,10 @@
   "https://www.famitsu.com/article/202612/96413",
   "https://www.famitsu.com/article/202612/96394",
   "https://www.famitsu.com/article/202612/96712",
-  "https://www.famitsu.com/article/202612/96769",
-  "https://www.famitsu.com/article/202612/96750"
+  "https://www.famitsu.com/article/202612/96769"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2166349.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/event/2166339.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2165108.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2166324.html?ref=rss",
