@@ -845,6 +845,8 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261221f",
+  "https://news.denfaminicogamer.jp/news/261221e",
   "https://news.denfaminicogamer.jp/news/2612202a",
   "https://news.denfaminicogamer.jp/news/261220z",
   "https://news.denfaminicogamer.jp/news/261220x",
@@ -2426,6 +2428,10 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437009",
+  "https://gamebiz.jp/news/437008",
+  "https://gamebiz.jp/news/437007",
+  "https://gamebiz.jp/news/436855",
   "https://gamebiz.jp/news/437006",
   "https://gamebiz.jp/news/437005",
   "https://gamebiz.jp/news/437004",
@@ -3909,6 +3915,7 @@
   "https://dengekionline.com/article/202612/97175"
  ],
  "https://cgworld.jp/atom.xml": [
+  "tag:cgworld.jp,2026:/article//37.21712",
   "tag:cgworld.jp,2026:/flashnews//35.21752",
   "tag:cgworld.jp,2026:/flashnews//35.21751",
   "tag:cgworld.jp,2026:/flashnews//35.21750",
