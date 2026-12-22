@@ -1386,6 +1386,7 @@
   "https://news.denfaminicogamer.jp/news/2612102c"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/98274",
   "https://www.famitsu.com/article/202612/98260",
   "https://www.famitsu.com/article/202612/98276",
   "https://www.famitsu.com/article/202612/98269",
@@ -1884,8 +1885,7 @@
   "https://www.famitsu.com/article/202612/96947",
   "https://www.famitsu.com/article/202612/96989",
   "https://www.famitsu.com/article/202612/96889",
-  "https://www.famitsu.com/article/202612/96897",
-  "https://www.famitsu.com/article/202612/96388"
+  "https://www.famitsu.com/article/202612/96897"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
   "https://game.watch.impress.co.jp/docs/news/2167066.html?ref=rss",
@@ -2141,6 +2141,9 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/22/176419.html",
+  "http://www.gamespark.jp/article/2026/12/22/176418.html",
+  "http://www.gamespark.jp/article/2026/12/22/176417.html",
   "http://www.gamespark.jp/article/2026/12/22/176416.html",
   "http://www.gamespark.jp/article/2026/12/22/176415.html",
   "http://www.gamespark.jp/article/2026/12/22/176414.html",
@@ -3726,6 +3729,7 @@
   "https://www.inside-games.jp/article/2026/12/14/192686.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98155",
   "https://dengekionline.com/article/202612/98275",
   "https://dengekionline.com/article/202612/98271",
   "https://dengekionline.com/article/202612/97877",
@@ -4224,8 +4228,7 @@
   "https://dengekionline.com/article/202612/97432",
   "https://dengekionline.com/article/202612/97437",
   "https://dengekionline.com/article/202612/97417",
-  "https://dengekionline.com/article/202612/97428",
-  "https://dengekionline.com/article/202612/97426"
+  "https://dengekionline.com/article/202612/97428"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21762",
