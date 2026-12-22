@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/999/G999902/20261208045/",
   "https://www.4gamer.net/games/999/G999905/20261222017/",
   "https://www.4gamer.net/games/486/G048621/20261222014/",
   "https://www.4gamer.net/games/068/G106899/20261222013/",
@@ -498,10 +499,10 @@
   "https://www.4gamer.net/games/959/G095967/20261210035/",
   "https://www.4gamer.net/games/065/G106584/20261210037/",
   "https://www.4gamer.net/games/238/G023885/20261210036/",
-  "https://www.4gamer.net/games/759/G075955/20261210034/",
-  "https://www.4gamer.net/games/997/G099766/20261210029/"
+  "https://www.4gamer.net/games/759/G075955/20261210034/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=486453",
   "https://automaton-media.com/?p=486420",
   "https://automaton-media.com/?p=486398",
   "https://automaton-media.com/?p=486338",
@@ -878,6 +879,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/2612222b",
   "https://news.denfaminicogamer.jp/news/2612222a",
   "https://news.denfaminicogamer.jp/news/261222w",
   "https://news.denfaminicogamer.jp/news/261222z",
@@ -2105,6 +2107,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/22/176393.html",
   "http://www.gamespark.jp/article/2026/12/22/176392.html",
   "http://www.gamespark.jp/article/2026/12/22/176391.html",
   "http://www.gamespark.jp/article/2026/12/22/176390.html",
@@ -2578,6 +2581,9 @@
   "http://www.gamespark.jp/article/2026/12/10/175905.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437082",
+  "https://gamebiz.jp/news/437081",
+  "https://gamebiz.jp/news/437080",
   "https://gamebiz.jp/news/437079",
   "https://gamebiz.jp/news/437077",
   "https://gamebiz.jp/news/437076",
@@ -3137,6 +3143,8 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/22/193157.html",
+  "https://www.inside-games.jp/article/2026/12/22/193156.html",
   "https://www.inside-games.jp/article/2026/12/22/193155.html",
   "https://www.inside-games.jp/article/2026/12/22/193154.html",
   "https://www.inside-games.jp/article/2026/12/22/193153.html",
@@ -3634,11 +3642,10 @@
   "https://www.inside-games.jp/article/2026/12/14/192661.html",
   "https://www.inside-games.jp/article/2026/12/14/192660.html",
   "https://www.inside-games.jp/article/2026/12/14/192659.html",
-  "https://www.inside-games.jp/article/2026/12/14/192658.html",
-  "https://www.inside-games.jp/article/2026/12/14/192657.html",
-  "https://www.inside-games.jp/article/2026/12/14/192656.html"
+  "https://www.inside-games.jp/article/2026/12/14/192658.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98201",
   "https://dengekionline.com/article/202612/98197",
   "https://dengekionline.com/article/202612/98206",
   "https://dengekionline.com/article/202612/97389",
@@ -4137,8 +4144,7 @@
   "https://dengekionline.com/article/202612/91740",
   "https://dengekionline.com/article/202612/97321",
   "https://dengekionline.com/article/202612/97349",
-  "https://dengekionline.com/article/202612/97294",
-  "https://dengekionline.com/article/202612/97208"
+  "https://dengekionline.com/article/202612/97294"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21761",
@@ -4261,6 +4267,10 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612220034/",
+  "https://www.gamer.ne.jp/news/202612220033/",
+  "https://www.gamer.ne.jp/news/202612220032/",
+  "https://www.gamer.ne.jp/news/202612220031/",
   "https://www.gamer.ne.jp/news/202612220030/",
   "https://www.gamer.ne.jp/news/202612220029/",
   "https://www.gamer.ne.jp/news/202612220028/",
@@ -4756,10 +4766,6 @@
   "https://www.gamer.ne.jp/news/202612140015/",
   "https://www.gamer.ne.jp/news/202612140014/",
   "https://www.gamer.ne.jp/news/202612140013/",
-  "https://www.gamer.ne.jp/news/202612140012/",
-  "https://www.gamer.ne.jp/news/202612140011/",
-  "https://www.gamer.ne.jp/news/202612140010/",
-  "https://www.gamer.ne.jp/news/202612140009/",
-  "https://www.gamer.ne.jp/news/202612140005/"
+  "https://www.gamer.ne.jp/news/202612140012/"
  ]
 }
