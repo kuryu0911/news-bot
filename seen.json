@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/999/G999905/20261222029/",
   "https://www.4gamer.net/games/015/G101542/20261222058/",
   "https://www.4gamer.net/games/622/G062211/20261221001/",
   "https://www.4gamer.net/games/050/G005068/20261222056/",
@@ -498,10 +499,10 @@
   "https://www.4gamer.net/games/013/G101399/20261211012/",
   "https://www.4gamer.net/games/066/G106612/20261211011/",
   "https://www.4gamer.net/games/348/G034881/20261211008/",
-  "https://www.4gamer.net/games/999/G999901/20261211003/",
-  "https://www.4gamer.net/games/991/G999106/20261110024/"
+  "https://www.4gamer.net/games/999/G999901/20261211003/"
  ],
  "https://automaton-media.com/feed/": [
+  "https://automaton-media.com/?p=486541",
   "https://automaton-media.com/?p=486528",
   "https://automaton-media.com/?p=486521",
   "https://automaton-media.com/?p=486503",
@@ -895,6 +896,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261223d",
   "https://news.denfaminicogamer.jp/news/261223b",
   "https://news.denfaminicogamer.jp/news/261223a",
   "https://news.denfaminicogamer.jp/news/2612232o",
@@ -2151,6 +2153,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/23/176433.html",
   "http://www.gamespark.jp/article/2026/12/23/176432.html",
   "http://www.gamespark.jp/article/2026/12/23/176431.html",
   "http://www.gamespark.jp/article/2026/12/23/176430.html",
@@ -2649,10 +2652,10 @@
   "http://www.gamespark.jp/article/2026/12/10/175920.html",
   "http://www.gamespark.jp/article/2026/12/10/175919.html",
   "http://www.gamespark.jp/article/2026/12/10/175918.html",
-  "http://www.gamespark.jp/article/2026/12/10/175917.html",
-  "http://www.gamespark.jp/article/2026/12/10/175916.html"
+  "http://www.gamespark.jp/article/2026/12/10/175917.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437104",
   "https://gamebiz.jp/news/436563",
   "https://gamebiz.jp/news/437103",
   "https://gamebiz.jp/news/437102",
@@ -3241,6 +3244,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/23/193194.html",
   "https://www.inside-games.jp/article/2026/12/23/193193.html",
   "https://www.inside-games.jp/article/2026/12/23/193192.html",
   "https://www.inside-games.jp/article/2026/12/23/193191.html",
@@ -3739,10 +3743,10 @@
   "https://www.inside-games.jp/article/2026/12/15/192698.html",
   "https://www.inside-games.jp/article/2026/12/15/192697.html",
   "https://www.inside-games.jp/article/2026/12/15/192696.html",
-  "https://www.inside-games.jp/article/2026/12/15/192695.html",
-  "https://www.inside-games.jp/article/2026/12/15/192694.html"
+  "https://www.inside-games.jp/article/2026/12/15/192695.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98285",
   "https://dengekionline.com/article/202612/97992",
   "https://dengekionline.com/article/202612/98291",
   "https://dengekionline.com/article/202612/97509",
@@ -4241,10 +4245,10 @@
   "https://dengekionline.com/article/202612/97421",
   "https://dengekionline.com/article/202612/97449",
   "https://dengekionline.com/article/202612/97446",
-  "https://dengekionline.com/article/202612/97444",
-  "https://dengekionline.com/article/202612/97445"
+  "https://dengekionline.com/article/202612/97444"
  ],
  "https://cgworld.jp/atom.xml": [
+  "tag:cgworld.jp,2026:/article//37.21705",
   "tag:cgworld.jp,2026:/flashnews//35.21766",
   "tag:cgworld.jp,2026:/flashnews//35.21762",
   "tag:cgworld.jp,2026:/flashnews//35.21761",
@@ -4292,6 +4296,7 @@
   "tag:cgworld.jp,2026:/regular//2.21662"
  ],
  "https://www.gamedeveloper.com/rss.xml": [
+  "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
   "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
   "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
   "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
