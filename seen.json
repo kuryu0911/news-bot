@@ -3321,6 +3321,8 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/24/193253.html",
+  "https://www.inside-games.jp/article/2026/12/24/193252.html",
   "https://www.inside-games.jp/article/2026/12/24/193251.html",
   "https://www.inside-games.jp/article/2026/12/24/193250.html",
   "https://www.inside-games.jp/article/2026/12/24/193249.html",
@@ -3818,9 +3820,7 @@
   "https://www.inside-games.jp/article/2026/12/16/192807.html",
   "https://www.inside-games.jp/article/2026/12/16/192806.html",
   "https://www.inside-games.jp/article/2026/12/16/192805.html",
-  "https://www.inside-games.jp/article/2026/12/16/192804.html",
-  "https://www.inside-games.jp/article/2026/12/16/192803.html",
-  "https://www.inside-games.jp/article/2026/12/16/192802.html"
+  "https://www.inside-games.jp/article/2026/12/16/192804.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
   "https://dengekionline.com/article/202612/98417",
@@ -4325,6 +4325,7 @@
   "https://dengekionline.com/article/202612/97372"
  ],
  "https://cgworld.jp/atom.xml": [
+  "tag:cgworld.jp,2026:/flashnews//35.21773",
   "tag:cgworld.jp,2026:/flashnews//35.21771",
   "tag:cgworld.jp,2026:/article//37.21716",
   "tag:cgworld.jp,2026:/article//37.21705",
