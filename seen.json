@@ -2194,6 +2194,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/23/176459.html",
   "http://www.gamespark.jp/article/2026/12/23/176458.html",
   "http://www.gamespark.jp/article/2026/12/23/176457.html",
   "http://www.gamespark.jp/article/2026/12/23/176456.html",
@@ -2692,8 +2693,7 @@
   "http://www.gamespark.jp/article/2026/12/11/175946.html",
   "http://www.gamespark.jp/article/2026/12/11/175945.html",
   "http://www.gamespark.jp/article/2026/12/11/175944.html",
-  "http://www.gamespark.jp/article/2026/12/11/175943.html",
-  "http://www.gamespark.jp/article/2026/12/11/175942.html"
+  "http://www.gamespark.jp/article/2026/12/11/175943.html"
  ],
  "https://gamebiz.jp/feed.rss": [
   "https://gamebiz.jp/news/437149",
@@ -3818,6 +3818,8 @@
   "https://www.inside-games.jp/article/2026/12/15/192744.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98401",
+  "https://dengekionline.com/article/202612/98362",
   "https://dengekionline.com/article/202612/98373",
   "https://dengekionline.com/article/202612/98278",
   "https://dengekionline.com/article/202612/98392",
@@ -4315,9 +4317,7 @@
   "https://dengekionline.com/article/202612/97433",
   "https://dengekionline.com/article/202612/97532",
   "https://dengekionline.com/article/202612/97535",
-  "https://dengekionline.com/article/202612/96468",
-  "https://dengekionline.com/article/202612/97196",
-  "https://dengekionline.com/article/202612/97324"
+  "https://dengekionline.com/article/202612/96468"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21771",
