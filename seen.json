@@ -1948,6 +1948,12 @@
   "https://www.famitsu.com/article/202612/96599"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/kikaku/2167461.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166343.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166307.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166303.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166856.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166822.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2167839.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2167830.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2167694.html?ref=rss",
@@ -2237,6 +2243,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/25/176507.html",
   "http://www.gamespark.jp/article/2026/12/24/176506.html",
   "http://www.gamespark.jp/article/2026/12/24/176505.html",
   "http://www.gamespark.jp/article/2026/12/24/176504.html",
@@ -2735,8 +2742,7 @@
   "http://www.gamespark.jp/article/2026/12/11/176011.html",
   "http://www.gamespark.jp/article/2026/12/11/176010.html",
   "http://www.gamespark.jp/article/2026/12/11/176009.html",
-  "http://www.gamespark.jp/article/2026/12/11/176008.html",
-  "http://www.gamespark.jp/article/2026/12/11/176007.html"
+  "http://www.gamespark.jp/article/2026/12/11/176008.html"
  ],
  "https://gamebiz.jp/feed.rss": [
   "https://gamebiz.jp/news/437206",
