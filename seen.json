@@ -969,6 +969,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261226s",
   "https://news.denfaminicogamer.jp/news/2612253d",
   "https://news.denfaminicogamer.jp/news/2612252y",
   "https://news.denfaminicogamer.jp/news/2612253c",
@@ -1467,8 +1468,7 @@
   "https://news.denfaminicogamer.jp/news/261213g",
   "https://news.denfaminicogamer.jp/news/261213d",
   "https://news.denfaminicogamer.jp/news/261213c",
-  "https://news.denfaminicogamer.jp/news/261213b",
-  "https://news.denfaminicogamer.jp/news/261213a"
+  "https://news.denfaminicogamer.jp/news/261213b"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
   "https://www.famitsu.com/article/202612/98571",
@@ -1973,6 +1973,9 @@
   "https://www.famitsu.com/article/202612/97255"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2167984.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166688.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2164972.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168290.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168243.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168229.html?ref=rss",
@@ -2284,6 +2287,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/25/176546.html",
   "http://www.gamespark.jp/article/2026/12/25/176545.html",
   "http://www.gamespark.jp/article/2026/12/25/176544.html",
   "http://www.gamespark.jp/article/2026/12/25/176543.html",
@@ -2782,10 +2786,10 @@
   "http://www.gamespark.jp/article/2026/12/12/176050.html",
   "http://www.gamespark.jp/article/2026/12/12/176049.html",
   "http://www.gamespark.jp/article/2026/12/12/176048.html",
-  "http://www.gamespark.jp/article/2026/12/12/176047.html",
-  "http://www.gamespark.jp/article/2026/12/12/176046.html"
+  "http://www.gamespark.jp/article/2026/12/12/176047.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437272",
   "https://gamebiz.jp/news/437269",
   "https://gamebiz.jp/news/437268",
   "https://gamebiz.jp/news/437265",
@@ -3284,8 +3288,7 @@
   "https://gamebiz.jp/news/436754",
   "https://gamebiz.jp/news/436756",
   "https://gamebiz.jp/news/436753",
-  "https://gamebiz.jp/news/436751",
-  "https://gamebiz.jp/news/436750"
+  "https://gamebiz.jp/news/436751"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/gaming-device/84929/ktc2727m1-maxamazon13",
