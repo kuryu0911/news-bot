@@ -2751,6 +2751,7 @@
   "http://www.gamespark.jp/article/2026/12/11/176015.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437208",
   "https://gamebiz.jp/news/437207",
   "https://gamebiz.jp/news/437206",
   "https://gamebiz.jp/news/437205",
@@ -3249,8 +3250,7 @@
   "https://gamebiz.jp/news/436706",
   "https://gamebiz.jp/news/436705",
   "https://gamebiz.jp/news/436704",
-  "https://gamebiz.jp/news/436589",
-  "https://gamebiz.jp/news/436587"
+  "https://gamebiz.jp/news/436589"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/silver-palace/84926/rpg",
@@ -3377,6 +3377,8 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/25/193315.html",
+  "https://www.inside-games.jp/article/2026/12/25/193314.html",
   "https://www.inside-games.jp/article/2026/12/25/193313.html",
   "https://www.inside-games.jp/article/2026/12/25/193312.html",
   "https://www.inside-games.jp/article/2026/12/25/193311.html",
@@ -3874,9 +3876,7 @@
   "https://www.inside-games.jp/article/2026/12/17/192869.html",
   "https://www.inside-games.jp/article/2026/12/17/192868.html",
   "https://www.inside-games.jp/article/2026/12/17/192867.html",
-  "https://www.inside-games.jp/article/2026/12/17/192866.html",
-  "https://www.inside-games.jp/article/2026/12/17/192865.html",
-  "https://www.inside-games.jp/article/2026/12/17/192864.html"
+  "https://www.inside-games.jp/article/2026/12/17/192866.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
   "https://dengekionline.com/article/202612/98354",
@@ -4381,6 +4381,7 @@
   "https://dengekionline.com/article/202612/97698"
  ],
  "https://cgworld.jp/atom.xml": [
+  "tag:cgworld.jp,2026:/flashnews//35.21777",
   "tag:cgworld.jp,2026:/article//37.21717",
   "tag:cgworld.jp,2026:/article//37.21714",
   "tag:cgworld.jp,2026:/flashnews//35.21773",
