@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/939/G093967/20261225003/",
   "https://www.4gamer.net/games/991/G999101/20261224043/",
   "https://www.4gamer.net/games/999/G999903/20261208033/",
   "https://www.4gamer.net/games/991/G999101/20261224006/",
@@ -498,8 +499,7 @@
   "https://www.4gamer.net/games/066/G106673/20261211097/",
   "https://www.4gamer.net/games/348/G034868/20261211096/",
   "https://www.4gamer.net/games/476/G047609/20261211094/",
-  "https://www.4gamer.net/games/393/G039361/20261211093/",
-  "https://www.4gamer.net/games/840/G084066/20261211092/"
+  "https://www.4gamer.net/games/393/G039361/20261211093/"
  ],
  "https://automaton-media.com/feed/": [
   "https://automaton-media.com/?p=487029",
@@ -949,6 +949,9 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261225j",
+  "https://news.denfaminicogamer.jp/news/261225l",
+  "https://news.denfaminicogamer.jp/news/261225v",
   "https://news.denfaminicogamer.jp/news/261225s",
   "https://news.denfaminicogamer.jp/news/2612252g",
   "https://news.denfaminicogamer.jp/news/261225h",
@@ -1445,12 +1448,10 @@
   "https://news.denfaminicogamer.jp/news/2612114s",
   "https://news.denfaminicogamer.jp/news/2612114d",
   "https://news.denfaminicogamer.jp/news/2612114r",
-  "https://news.denfaminicogamer.jp/news/2612114h",
-  "https://news.denfaminicogamer.jp/news/261211r",
-  "https://news.denfaminicogamer.jp/news/2612112p",
-  "https://news.denfaminicogamer.jp/news/2612114l"
+  "https://news.denfaminicogamer.jp/news/2612114h"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/98531",
   "https://www.famitsu.com/article/202612/98492",
   "https://www.famitsu.com/article/202612/98501",
   "https://www.famitsu.com/article/202612/98526",
@@ -1949,10 +1950,10 @@
   "https://www.famitsu.com/article/202612/97108",
   "https://www.famitsu.com/article/202612/97133",
   "https://www.famitsu.com/article/202612/96677",
-  "https://www.famitsu.com/article/202612/97132",
-  "https://www.famitsu.com/article/202612/97102"
+  "https://www.famitsu.com/article/202612/97132"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2167939.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2167920.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2167779.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/kikaku/2167461.html?ref=rss",
@@ -2752,6 +2753,7 @@
   "http://www.gamespark.jp/article/2026/12/11/176016.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437215",
   "https://gamebiz.jp/news/437210",
   "https://gamebiz.jp/news/437214",
   "https://gamebiz.jp/news/437156",
@@ -3250,8 +3252,7 @@
   "https://gamebiz.jp/news/436714",
   "https://gamebiz.jp/news/436510",
   "https://gamebiz.jp/news/436712",
-  "https://gamebiz.jp/news/436711",
-  "https://gamebiz.jp/news/436710"
+  "https://gamebiz.jp/news/436711"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/silver-palace/84926/rpg",
@@ -3378,6 +3379,8 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/25/193322.html",
+  "https://www.inside-games.jp/article/2026/12/25/193321.html",
   "https://www.inside-games.jp/article/2026/12/25/193320.html",
   "https://www.inside-games.jp/article/2026/12/25/193319.html",
   "https://www.inside-games.jp/article/2026/12/25/193318.html",
@@ -3875,11 +3878,11 @@
   "https://www.inside-games.jp/article/2026/12/17/192876.html",
   "https://www.inside-games.jp/article/2026/12/17/192875.html",
   "https://www.inside-games.jp/article/2026/12/17/192874.html",
-  "https://www.inside-games.jp/article/2026/12/17/192873.html",
-  "https://www.inside-games.jp/article/2026/12/17/192872.html",
-  "https://www.inside-games.jp/article/2026/12/17/192871.html"
+  "https://www.inside-games.jp/article/2026/12/17/192873.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/96615",
+  "https://dengekionline.com/article/202612/98346",
   "https://dengekionline.com/article/202612/97968",
   "https://dengekionline.com/article/202612/98354",
   "https://dengekionline.com/article/202612/98529",
@@ -4377,9 +4380,7 @@
   "https://dengekionline.com/article/202612/97707",
   "https://dengekionline.com/article/202612/97703",
   "https://dengekionline.com/article/202612/97709",
-  "https://dengekionline.com/article/202612/97701",
-  "https://dengekionline.com/article/202612/97699",
-  "https://dengekionline.com/article/202612/97702"
+  "https://dengekionline.com/article/202612/97701"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/special-feature//36.21738",
