@@ -2295,6 +2295,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/26/176562.html",
   "http://www.gamespark.jp/article/2026/12/26/176561.html",
   "http://www.gamespark.jp/article/2026/12/26/176560.html",
   "http://www.gamespark.jp/article/2026/12/26/176559.html",
@@ -2793,8 +2794,7 @@
   "http://www.gamespark.jp/article/2026/12/12/176066.html",
   "http://www.gamespark.jp/article/2026/12/12/176065.html",
   "http://www.gamespark.jp/article/2026/12/12/176064.html",
-  "http://www.gamespark.jp/article/2026/12/12/176063.html",
-  "http://www.gamespark.jp/article/2026/12/12/176062.html"
+  "http://www.gamespark.jp/article/2026/12/12/176063.html"
  ],
  "https://gamebiz.jp/feed.rss": [
   "https://gamebiz.jp/news/437278",
@@ -3930,6 +3930,7 @@
   "https://www.inside-games.jp/article/2026/12/19/192990.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98672",
   "https://dengekionline.com/article/202612/98504",
   "https://dengekionline.com/article/202612/98667",
   "https://dengekionline.com/article/202612/98663",
@@ -4428,8 +4429,7 @@
   "https://dengekionline.com/article/202612/97829",
   "https://dengekionline.com/article/202612/97825",
   "https://dengekionline.com/article/202612/97828",
-  "https://dengekionline.com/article/202612/97822",
-  "https://dengekionline.com/article/202612/97826"
+  "https://dengekionline.com/article/202612/97822"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21753",
@@ -4573,6 +4573,7 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612260015/",
   "https://www.gamer.ne.jp/news/202612260006/",
   "https://www.gamer.ne.jp/news/202612260014/",
   "https://www.gamer.ne.jp/news/202612260013/",
@@ -5071,7 +5072,6 @@
   "https://www.gamer.ne.jp/news/202612180044/",
   "https://www.gamer.ne.jp/news/202612180043/",
   "https://www.gamer.ne.jp/news/202612180042/",
-  "https://www.gamer.ne.jp/news/202612180041/",
-  "https://www.gamer.ne.jp/news/202612180040/"
+  "https://www.gamer.ne.jp/news/202612180041/"
  ]
 }
