@@ -1483,6 +1483,7 @@
   "https://news.denfaminicogamer.jp/news/261214t"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/98684",
   "https://www.famitsu.com/article/202612/98601",
   "https://www.famitsu.com/article/202612/98668",
   "https://www.famitsu.com/article/202612/98499",
@@ -1981,10 +1982,11 @@
   "https://www.famitsu.com/article/202612/97320",
   "https://www.famitsu.com/article/202612/97291",
   "https://www.famitsu.com/article/202612/97303",
-  "https://www.famitsu.com/article/202612/97292",
-  "https://www.famitsu.com/article/202612/97285"
+  "https://www.famitsu.com/article/202612/97292"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2166691.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166690.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168384.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2167984.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2166688.html?ref=rss",
@@ -4578,6 +4580,7 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612270004/",
   "https://www.gamer.ne.jp/news/202612260003/",
   "https://www.gamer.ne.jp/news/202612260024/",
   "https://www.gamer.ne.jp/news/202612260023/",
@@ -5076,7 +5079,6 @@
   "https://www.gamer.ne.jp/news/202612180057/",
   "https://www.gamer.ne.jp/news/202612180056/",
   "https://www.gamer.ne.jp/news/202612180055/",
-  "https://www.gamer.ne.jp/news/202612180054/",
-  "https://www.gamer.ne.jp/news/202612180053/"
+  "https://www.gamer.ne.jp/news/202612180054/"
  ]
 }
