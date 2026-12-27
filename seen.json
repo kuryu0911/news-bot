@@ -2306,6 +2306,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/27/176580.html",
   "http://www.gamespark.jp/article/2026/12/27/176579.html",
   "http://www.gamespark.jp/article/2026/12/27/176578.html",
   "http://www.gamespark.jp/article/2026/12/27/176577.html",
@@ -2804,10 +2805,10 @@
   "http://www.gamespark.jp/article/2026/12/13/176084.html",
   "http://www.gamespark.jp/article/2026/12/13/176083.html",
   "http://www.gamespark.jp/article/2026/12/13/176082.html",
-  "http://www.gamespark.jp/article/2026/12/13/176081.html",
-  "http://www.gamespark.jp/article/2026/12/13/176080.html"
+  "http://www.gamespark.jp/article/2026/12/13/176081.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437245",
   "https://gamebiz.jp/news/437246",
   "https://gamebiz.jp/news/437281",
   "https://gamebiz.jp/news/437242",
@@ -3306,8 +3307,7 @@
   "https://gamebiz.jp/news/436774",
   "https://gamebiz.jp/news/436773",
   "https://gamebiz.jp/news/436772",
-  "https://gamebiz.jp/news/436771",
-  "https://gamebiz.jp/news/436249"
+  "https://gamebiz.jp/news/436771"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/crossfire/84840/codtpscrossfire",
@@ -3942,6 +3942,7 @@
   "https://www.inside-games.jp/article/2026/12/20/193019.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98719",
   "https://dengekionline.com/article/202612/98714",
   "https://dengekionline.com/article/202612/98715",
   "https://dengekionline.com/article/202612/98711",
@@ -4440,8 +4441,7 @@
   "https://dengekionline.com/article/202612/96734",
   "https://dengekionline.com/article/202612/96497",
   "https://dengekionline.com/article/202612/97744",
-  "https://dengekionline.com/article/202612/97510",
-  "https://dengekionline.com/article/202612/97878"
+  "https://dengekionline.com/article/202612/97510"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21753",
