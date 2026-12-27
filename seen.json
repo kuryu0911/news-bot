@@ -3310,6 +3310,7 @@
   "https://gamebiz.jp/news/436767"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/crossfire/84840/codtpscrossfire",
   "https://jp.ign.com/games/84897/indie-developers-conference-2026",
   "https://jp.ign.com/gaming-device/84929/ktc2727m1-maxamazon13",
   "https://jp.ign.com/pokemon-waves/84931/pokmon-gen-10-reveal-over-40-stills-from-the-winds-waves-trailer",
@@ -3439,6 +3440,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/27/193413.html",
   "https://www.inside-games.jp/article/2026/12/27/193412.html",
   "https://www.inside-games.jp/article/2026/12/27/193411.html",
   "https://www.inside-games.jp/article/2026/12/27/193410.html",
@@ -3937,10 +3939,10 @@
   "https://www.inside-games.jp/article/2026/12/20/193017.html",
   "https://www.inside-games.jp/article/2026/12/20/193016.html",
   "https://www.inside-games.jp/article/2026/12/20/193015.html",
-  "https://www.inside-games.jp/article/2026/12/20/193014.html",
-  "https://www.inside-games.jp/article/2026/12/20/193013.html"
+  "https://www.inside-games.jp/article/2026/12/20/193014.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98637",
   "https://dengekionline.com/article/202612/98566",
   "https://dengekionline.com/article/202612/98052",
   "https://dengekionline.com/article/202612/97999",
@@ -4439,8 +4441,7 @@
   "https://dengekionline.com/article/202612/97898",
   "https://dengekionline.com/article/202612/97887",
   "https://dengekionline.com/article/202612/96587",
-  "https://dengekionline.com/article/202612/97886",
-  "https://dengekionline.com/article/202612/97892"
+  "https://dengekionline.com/article/202612/97886"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21753",
