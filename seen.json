@@ -991,6 +991,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261227l",
   "https://news.denfaminicogamer.jp/news/261227k",
   "https://news.denfaminicogamer.jp/news/261227j",
   "https://news.denfaminicogamer.jp/news/261227h",
@@ -1489,8 +1490,7 @@
   "https://news.denfaminicogamer.jp/news/261215k",
   "https://news.denfaminicogamer.jp/news/261215a",
   "https://news.denfaminicogamer.jp/news/261215z",
-  "https://news.denfaminicogamer.jp/news/2612142k",
-  "https://news.denfaminicogamer.jp/news/261215o"
+  "https://news.denfaminicogamer.jp/news/2612142k"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
   "https://www.famitsu.com/article/202612/98741",
@@ -1995,6 +1995,9 @@
   "https://www.famitsu.com/article/202612/97174"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2168152.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/kikaku/2166881.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2166694.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2166691.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2166690.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168384.html?ref=rss",
