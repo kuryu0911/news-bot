@@ -2843,6 +2843,7 @@
   "http://www.gamespark.jp/article/2026/12/14/176102.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437331",
   "https://gamebiz.jp/news/437330",
   "https://gamebiz.jp/news/437314",
   "https://gamebiz.jp/news/437328",
@@ -3341,8 +3342,7 @@
   "https://gamebiz.jp/news/436831",
   "https://gamebiz.jp/news/436830",
   "https://gamebiz.jp/news/436811",
-  "https://gamebiz.jp/news/436829",
-  "https://gamebiz.jp/news/436828"
+  "https://gamebiz.jp/news/436829"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/goty-top-10-p-2026/84898/gta62026goty",
@@ -4629,6 +4629,7 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612280047/",
   "https://www.gamer.ne.jp/news/202612280046/",
   "https://www.gamer.ne.jp/news/202612280045/",
   "https://www.gamer.ne.jp/news/202612280005/",
@@ -5127,7 +5128,6 @@
   "https://www.gamer.ne.jp/news/202612190006/",
   "https://www.gamer.ne.jp/news/202612190005/",
   "https://www.gamer.ne.jp/news/202612190004/",
-  "https://www.gamer.ne.jp/news/202612190003/",
-  "https://www.gamer.ne.jp/news/202612190002/"
+  "https://www.gamer.ne.jp/news/202612190003/"
  ]
 }
