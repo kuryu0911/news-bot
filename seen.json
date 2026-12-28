@@ -2838,6 +2838,7 @@
   "http://www.gamespark.jp/article/2026/12/14/176095.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437323",
   "https://gamebiz.jp/news/437322",
   "https://gamebiz.jp/news/437321",
   "https://gamebiz.jp/news/437320",
@@ -3336,10 +3337,10 @@
   "https://gamebiz.jp/news/436826",
   "https://gamebiz.jp/news/436825",
   "https://gamebiz.jp/news/436824",
-  "https://gamebiz.jp/news/436823",
-  "https://gamebiz.jp/news/436822"
+  "https://gamebiz.jp/news/436823"
  ],
  "https://jp.ign.com/feed.xml": [
+  "https://jp.ign.com/goty-top-10-p-2026/84898/gta62026goty",
   "https://jp.ign.com/metro-2039/84868/metrometro-2039ign-first",
   "https://jp.ign.com/crossfire/84840/codtpscrossfire",
   "https://jp.ign.com/games/84897/indie-developers-conference-2026",
@@ -3471,6 +3472,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/28/193453.html",
   "https://www.inside-games.jp/article/2026/12/28/193452.html",
   "https://www.inside-games.jp/article/2026/12/28/193451.html",
   "https://www.inside-games.jp/article/2026/12/28/193450.html",
@@ -3969,10 +3971,10 @@
   "https://www.inside-games.jp/article/2026/12/21/193057.html",
   "https://www.inside-games.jp/article/2026/12/21/193056.html",
   "https://www.inside-games.jp/article/2026/12/21/193055.html",
-  "https://www.inside-games.jp/article/2026/12/21/193054.html",
-  "https://www.inside-games.jp/article/2026/12/21/193053.html"
+  "https://www.inside-games.jp/article/2026/12/21/193054.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98796",
   "https://dengekionline.com/article/202612/98753",
   "https://dengekionline.com/article/202612/98793",
   "https://dengekionline.com/article/202612/98788",
@@ -4471,8 +4473,7 @@
   "https://dengekionline.com/article/202612/97983",
   "https://dengekionline.com/article/202612/98007",
   "https://dengekionline.com/article/202612/97905",
-  "https://dengekionline.com/article/202612/97953",
-  "https://dengekionline.com/article/202612/98011"
+  "https://dengekionline.com/article/202612/97953"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21783",
