@@ -1016,6 +1016,8 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261229l",
+  "https://news.denfaminicogamer.jp/kikakuthetower/261229v",
   "https://news.denfaminicogamer.jp/kikakuthetower/261229e",
   "https://news.denfaminicogamer.jp/news/261229i",
   "https://news.denfaminicogamer.jp/kikakuthetower/261229a",
@@ -1513,9 +1515,7 @@
   "https://news.denfaminicogamer.jp/news/2612152j",
   "https://news.denfaminicogamer.jp/kikakuthetower/2612152u",
   "https://news.denfaminicogamer.jp/news/2612152m",
-  "https://news.denfaminicogamer.jp/news/2612152y",
-  "https://news.denfaminicogamer.jp/news/2612152r",
-  "https://news.denfaminicogamer.jp/news/2612152k"
+  "https://news.denfaminicogamer.jp/news/2612152y"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
   "https://www.famitsu.com/article/202612/98832",
@@ -2856,6 +2856,8 @@
   "http://www.gamespark.jp/article/2026/12/14/176108.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437349",
+  "https://gamebiz.jp/news/437348",
   "https://gamebiz.jp/news/437093",
   "https://gamebiz.jp/news/437347",
   "https://gamebiz.jp/news/437346",
@@ -3353,9 +3355,7 @@
   "https://gamebiz.jp/news/436851",
   "https://gamebiz.jp/news/436852",
   "https://gamebiz.jp/news/436849",
-  "https://gamebiz.jp/news/436850",
-  "https://gamebiz.jp/news/436848",
-  "https://gamebiz.jp/news/436847"
+  "https://gamebiz.jp/news/436850"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/goty-top-10-p-2026/84898/gta62026goty",
@@ -4642,6 +4642,8 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612290027/",
+  "https://www.gamer.ne.jp/news/202612290026/",
   "https://www.gamer.ne.jp/news/202612290014/",
   "https://www.gamer.ne.jp/news/202612290025/",
   "https://www.gamer.ne.jp/news/202612290024/",
@@ -5139,8 +5141,6 @@
   "https://www.gamer.ne.jp/news/202612190025/",
   "https://www.gamer.ne.jp/news/202612190024/",
   "https://www.gamer.ne.jp/news/202612190023/",
-  "https://www.gamer.ne.jp/news/202612190022/",
-  "https://www.gamer.ne.jp/news/202612190021/",
-  "https://www.gamer.ne.jp/news/202612190020/"
+  "https://www.gamer.ne.jp/news/202612190022/"
  ]
 }
