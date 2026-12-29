@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/056/G105650/20261208039/",
   "https://www.4gamer.net/games/521/G052100/20261228033/",
   "https://www.4gamer.net/games/635/G063504/20261229002/",
   "https://www.4gamer.net/games/009/G100911/20261229001/",
@@ -498,8 +499,7 @@
   "https://www.4gamer.net/games/026/G102652/20261215028/",
   "https://www.4gamer.net/games/863/G086399/20261215031/",
   "https://www.4gamer.net/games/991/G999106/20261215029/",
-  "https://www.4gamer.net/games/061/G106100/20261215025/",
-  "https://www.4gamer.net/games/238/G023898/20261215027/"
+  "https://www.4gamer.net/games/061/G106100/20261215025/"
  ],
  "https://automaton-media.com/feed/": [
   "https://automaton-media.com/?p=487723",
@@ -2024,6 +2024,10 @@
   "https://www.famitsu.com/article/202612/97145"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/feature/2167820.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2167118.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2167114.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/feature/2164092.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168722.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168718.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168719.html?ref=rss",
@@ -2863,6 +2867,8 @@
   "http://www.gamespark.jp/article/2026/12/14/176118.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437370",
+  "https://gamebiz.jp/news/437369",
   "https://gamebiz.jp/news/437368",
   "https://gamebiz.jp/news/437309",
   "https://gamebiz.jp/news/437367",
@@ -3360,9 +3366,7 @@
   "https://gamebiz.jp/news/436873",
   "https://gamebiz.jp/news/436872",
   "https://gamebiz.jp/news/436871",
-  "https://gamebiz.jp/news/436870",
-  "https://gamebiz.jp/news/436869",
-  "https://gamebiz.jp/news/436868"
+  "https://gamebiz.jp/news/436870"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/goty-top-10-p-2026/84933/1gta62026goty",
