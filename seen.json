@@ -1522,6 +1522,7 @@
   "https://news.denfaminicogamer.jp/news/2612153b"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/98795",
   "https://www.famitsu.com/article/202612/98134",
   "https://www.famitsu.com/article/202612/98862",
   "https://www.famitsu.com/article/202612/98846",
@@ -2020,8 +2021,7 @@
   "https://www.famitsu.com/article/202612/97126",
   "https://www.famitsu.com/article/202612/97411",
   "https://www.famitsu.com/article/202612/97454",
-  "https://www.famitsu.com/article/202612/97460",
-  "https://www.famitsu.com/article/202612/97385"
+  "https://www.famitsu.com/article/202612/97460"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
   "https://game.watch.impress.co.jp/docs/news/2168722.html?ref=rss",
@@ -2361,6 +2361,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/29/176615.html",
   "http://www.gamespark.jp/article/2026/12/29/176614.html",
   "http://www.gamespark.jp/article/2026/12/29/176613.html",
   "http://www.gamespark.jp/article/2026/12/29/176612.html",
@@ -2859,10 +2860,10 @@
   "http://www.gamespark.jp/article/2026/12/14/176119.html",
   "http://www.gamespark.jp/article/2026/12/14/176118.html",
   "http://www.gamespark.jp/article/2026/12/14/176117.html",
-  "http://www.gamespark.jp/article/2026/12/14/176116.html",
-  "http://www.gamespark.jp/article/2026/12/14/176115.html"
+  "http://www.gamespark.jp/article/2026/12/14/176116.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437368",
   "https://gamebiz.jp/news/437309",
   "https://gamebiz.jp/news/437367",
   "https://gamebiz.jp/news/437363",
@@ -3361,8 +3362,7 @@
   "https://gamebiz.jp/news/436871",
   "https://gamebiz.jp/news/436870",
   "https://gamebiz.jp/news/436869",
-  "https://gamebiz.jp/news/436868",
-  "https://gamebiz.jp/news/436867"
+  "https://gamebiz.jp/news/436868"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/goty-top-10-p-2026/84933/1gta62026goty",
@@ -4000,6 +4000,11 @@
   "https://www.inside-games.jp/article/2026/12/21/193087.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98873",
+  "https://dengekionline.com/article/202612/98746",
+  "https://dengekionline.com/article/202612/98871",
+  "https://dengekionline.com/article/202612/98802",
+  "https://dengekionline.com/article/202612/98849",
   "https://dengekionline.com/article/202612/93453",
   "https://dengekionline.com/article/202612/98870",
   "https://dengekionline.com/article/202612/98745",
@@ -4494,12 +4499,7 @@
   "https://dengekionline.com/article/202612/98093",
   "https://dengekionline.com/article/202612/98090",
   "https://dengekionline.com/article/202612/98088",
-  "https://dengekionline.com/article/202612/98023",
-  "https://dengekionline.com/article/202612/97212",
-  "https://dengekionline.com/article/202612/98080",
-  "https://dengekionline.com/article/202612/98008",
-  "https://dengekionline.com/article/202612/98085",
-  "https://dengekionline.com/article/202612/97210"
+  "https://dengekionline.com/article/202612/98023"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21783",
@@ -4650,6 +4650,8 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612290036/",
+  "https://www.gamer.ne.jp/news/202612290035/",
   "https://www.gamer.ne.jp/news/202612290012/",
   "https://www.gamer.ne.jp/news/202612290034/",
   "https://www.gamer.ne.jp/news/202612290032/",
@@ -5147,8 +5149,6 @@
   "https://www.gamer.ne.jp/news/202612200004/",
   "https://www.gamer.ne.jp/news/202612200003/",
   "https://www.gamer.ne.jp/news/202612200002/",
-  "https://www.gamer.ne.jp/news/202612200012/",
-  "https://www.gamer.ne.jp/news/202612200008/",
-  "https://www.gamer.ne.jp/news/202612200011/"
+  "https://www.gamer.ne.jp/news/202612200012/"
  ]
 }
