@@ -2853,6 +2853,7 @@
   "http://www.gamespark.jp/article/2026/12/14/176107.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437342",
   "https://gamebiz.jp/news/437341",
   "https://gamebiz.jp/news/437340",
   "https://gamebiz.jp/news/437339",
@@ -3351,8 +3352,7 @@
   "https://gamebiz.jp/news/436842",
   "https://gamebiz.jp/news/436841",
   "https://gamebiz.jp/news/436840",
-  "https://gamebiz.jp/news/436839",
-  "https://gamebiz.jp/news/436838"
+  "https://gamebiz.jp/news/436839"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/goty-top-10-p-2026/84898/gta62026goty",
@@ -3989,6 +3989,7 @@
   "https://www.inside-games.jp/article/2026/12/21/193079.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98053",
   "https://dengekionline.com/article/202612/98722",
   "https://dengekionline.com/article/202612/96616",
   "https://dengekionline.com/article/202612/97080",
@@ -4487,8 +4488,7 @@
   "https://dengekionline.com/article/202612/97871",
   "https://dengekionline.com/article/202612/96498",
   "https://dengekionline.com/article/202612/98012",
-  "https://dengekionline.com/article/202612/97732",
-  "https://dengekionline.com/article/202612/98057"
+  "https://dengekionline.com/article/202612/97732"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21783",
@@ -4639,6 +4639,7 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612290016/",
   "https://www.gamer.ne.jp/news/202612290018/",
   "https://www.gamer.ne.jp/news/202612290013/",
   "https://www.gamer.ne.jp/news/202612290006/",
@@ -5137,7 +5138,6 @@
   "https://www.gamer.ne.jp/news/202612190010/",
   "https://www.gamer.ne.jp/news/202612190009/",
   "https://www.gamer.ne.jp/news/202612190008/",
-  "https://www.gamer.ne.jp/news/202612190007/",
-  "https://www.gamer.ne.jp/news/202612190006/"
+  "https://www.gamer.ne.jp/news/202612190007/"
  ]
 }
