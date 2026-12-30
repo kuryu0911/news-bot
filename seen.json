@@ -2379,6 +2379,8 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/30/176641.html",
+  "http://www.gamespark.jp/article/2026/12/30/176640.html",
   "http://www.gamespark.jp/article/2026/12/30/176639.html",
   "http://www.gamespark.jp/article/2026/12/30/176638.html",
   "http://www.gamespark.jp/article/2026/12/30/176637.html",
@@ -2876,11 +2878,10 @@
   "http://www.gamespark.jp/article/2026/12/15/176145.html",
   "http://www.gamespark.jp/article/2026/12/15/176144.html",
   "http://www.gamespark.jp/article/2026/12/15/176143.html",
-  "http://www.gamespark.jp/article/2026/12/15/176142.html",
-  "http://www.gamespark.jp/article/2026/12/15/176141.html",
-  "http://www.gamespark.jp/article/2026/12/15/176140.html"
+  "http://www.gamespark.jp/article/2026/12/15/176142.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437388",
   "https://gamebiz.jp/news/437329",
   "https://gamebiz.jp/news/437387",
   "https://gamebiz.jp/news/437386",
@@ -3379,8 +3380,7 @@
   "https://gamebiz.jp/news/436780",
   "https://gamebiz.jp/news/436895",
   "https://gamebiz.jp/news/436894",
-  "https://gamebiz.jp/news/436893",
-  "https://gamebiz.jp/news/436892"
+  "https://gamebiz.jp/news/436893"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/goty-top-10-p-2026/84933/1gta62026goty",
