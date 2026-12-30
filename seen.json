@@ -1033,6 +1033,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261230q",
   "https://news.denfaminicogamer.jp/news/261230p",
   "https://news.denfaminicogamer.jp/news/261230a",
   "https://news.denfaminicogamer.jp/news/261230o",
@@ -1531,10 +1532,10 @@
   "https://news.denfaminicogamer.jp/news/261216t",
   "https://news.denfaminicogamer.jp/news/261216n",
   "https://news.denfaminicogamer.jp/news/261216i",
-  "https://news.denfaminicogamer.jp/news/261216j",
-  "https://news.denfaminicogamer.jp/news/261216k"
+  "https://news.denfaminicogamer.jp/news/261216j"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
+  "https://www.famitsu.com/article/202612/98951",
   "https://www.famitsu.com/article/202612/98767",
   "https://www.famitsu.com/article/202612/98948",
   "https://www.famitsu.com/article/202612/98777",
@@ -2033,10 +2034,12 @@
   "https://www.famitsu.com/article/202612/97529",
   "https://www.famitsu.com/article/202612/97527",
   "https://www.famitsu.com/article/202612/97232",
-  "https://www.famitsu.com/article/202612/97231",
-  "https://www.famitsu.com/article/202612/97230"
+  "https://www.famitsu.com/article/202612/97231"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2168662.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/feature/2168185.html?ref=rss",
+  "https://game.watch.impress.co.jp/docs/news/2167478.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168710.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/feature/2167820.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2167118.html?ref=rss",
@@ -2881,6 +2884,8 @@
   "http://www.gamespark.jp/article/2026/12/15/176142.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437390",
+  "https://gamebiz.jp/news/437389",
   "https://gamebiz.jp/news/437388",
   "https://gamebiz.jp/news/437329",
   "https://gamebiz.jp/news/437387",
@@ -3378,9 +3383,7 @@
   "https://gamebiz.jp/news/436897",
   "https://gamebiz.jp/news/436896",
   "https://gamebiz.jp/news/436780",
-  "https://gamebiz.jp/news/436895",
-  "https://gamebiz.jp/news/436894",
-  "https://gamebiz.jp/news/436893"
+  "https://gamebiz.jp/news/436895"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/goty-top-10-p-2026/84933/1gta62026goty",
