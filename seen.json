@@ -3548,6 +3548,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2027/01/01/193587.html",
   "https://www.inside-games.jp/article/2027/01/01/193586.html",
   "https://www.inside-games.jp/article/2027/01/01/193585.html",
   "https://www.inside-games.jp/article/2027/01/01/193584.html",
@@ -4046,10 +4047,11 @@
   "https://www.inside-games.jp/article/2026/12/23/193191.html",
   "https://www.inside-games.jp/article/2026/12/23/193190.html",
   "https://www.inside-games.jp/article/2026/12/23/193189.html",
-  "https://www.inside-games.jp/article/2026/12/23/193188.html",
-  "https://www.inside-games.jp/article/2026/12/23/193187.html"
+  "https://www.inside-games.jp/article/2026/12/23/193188.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202701/98987",
+  "https://dengekionline.com/article/202701/99014",
   "https://dengekionline.com/article/202701/99011",
   "https://dengekionline.com/article/202701/98921",
   "https://dengekionline.com/article/202701/98473",
@@ -4547,9 +4549,7 @@
   "https://dengekionline.com/article/202612/98155",
   "https://dengekionline.com/article/202612/98275",
   "https://dengekionline.com/article/202612/98271",
-  "https://dengekionline.com/article/202612/97877",
-  "https://dengekionline.com/article/202612/97242",
-  "https://dengekionline.com/article/202612/98210"
+  "https://dengekionline.com/article/202612/97877"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21783",
@@ -4623,6 +4623,7 @@
   "tag:cgworld.jp,2026:/regular//2.21662"
  ],
  "https://www.gamedeveloper.com/rss.xml": [
+  "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
   "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
   "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
   "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
