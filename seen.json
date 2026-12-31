@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/758/G075860/20261224025/",
   "https://www.4gamer.net/games/648/G064898/20261225002/",
   "https://www.4gamer.net/games/095/G009575/20261230003/",
   "https://www.4gamer.net/games/979/G097904/20261209009/",
@@ -498,8 +499,7 @@
   "https://www.4gamer.net/games/999/G999903/20261216005/",
   "https://www.4gamer.net/games/026/G002654/20261215039/",
   "https://www.4gamer.net/games/024/G102448/20261204006/",
-  "https://www.4gamer.net/games/183/G018339/20261215045/",
-  "https://www.4gamer.net/games/001/G000189/20261208060/"
+  "https://www.4gamer.net/games/183/G018339/20261215045/"
  ],
  "https://automaton-media.com/feed/": [
   "https://automaton-media.com/?p=487913",
@@ -1040,6 +1040,8 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/261231i",
+  "https://news.denfaminicogamer.jp/news/261231h",
   "https://news.denfaminicogamer.jp/kikakuthetower/261231z",
   "https://news.denfaminicogamer.jp/news/261231v",
   "https://news.denfaminicogamer.jp/kikakuthetower/261231x",
@@ -1537,9 +1539,7 @@
   "https://news.denfaminicogamer.jp/news/261216w",
   "https://news.denfaminicogamer.jp/interview/261216r",
   "https://news.denfaminicogamer.jp/kikakuthetower/261216a",
-  "https://news.denfaminicogamer.jp/news/261216s",
-  "https://news.denfaminicogamer.jp/?p=1704375",
-  "https://news.denfaminicogamer.jp/news/261216p"
+  "https://news.denfaminicogamer.jp/news/261216s"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
   "https://www.famitsu.com/article/202612/98965",
@@ -2044,6 +2044,7 @@
   "https://www.famitsu.com/article/202612/97041"
  ],
  "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf": [
+  "https://game.watch.impress.co.jp/docs/news/2168711.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168800.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/review/rev1/2168380.html?ref=rss",
   "https://game.watch.impress.co.jp/docs/news/2168662.html?ref=rss",
@@ -2391,6 +2392,7 @@
   "https://game.watch.impress.co.jp/docs/news/2163585.html?ref=rss"
  ],
  "https://www.gamespark.jp/rss20/index.rdf": [
+  "http://www.gamespark.jp/article/2026/12/31/176650.html",
   "http://www.gamespark.jp/article/2026/12/31/176649.html",
   "http://www.gamespark.jp/article/2026/12/31/176648.html",
   "http://www.gamespark.jp/article/2026/12/31/176647.html",
@@ -2889,10 +2891,10 @@
   "http://www.gamespark.jp/article/2026/12/15/176154.html",
   "http://www.gamespark.jp/article/2026/12/15/176153.html",
   "http://www.gamespark.jp/article/2026/12/15/176152.html",
-  "http://www.gamespark.jp/article/2026/12/15/176151.html",
-  "http://www.gamespark.jp/article/2026/12/15/176150.html"
+  "http://www.gamespark.jp/article/2026/12/15/176151.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437394",
   "https://gamebiz.jp/news/437177",
   "https://gamebiz.jp/news/437393",
   "https://gamebiz.jp/news/437392",
@@ -3391,8 +3393,7 @@
   "https://gamebiz.jp/news/436903",
   "https://gamebiz.jp/news/436902",
   "https://gamebiz.jp/news/436901",
-  "https://gamebiz.jp/news/436900",
-  "https://gamebiz.jp/news/436899"
+  "https://gamebiz.jp/news/436900"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/fire-emblem-fortunes-weave/84937/",
@@ -3529,6 +3530,7 @@
   "https://jp.ign.com/shaberisugi-gamer/84713/vi-1222026"
  ],
  "https://www.inside-games.jp/rss20/index.rdf": [
+  "https://www.inside-games.jp/article/2026/12/31/193554.html",
   "https://www.inside-games.jp/article/2026/12/31/193553.html",
   "https://www.inside-games.jp/article/2026/12/31/193552.html",
   "https://www.inside-games.jp/article/2026/12/31/193551.html",
@@ -4027,10 +4029,11 @@
   "https://www.inside-games.jp/article/2026/12/22/193158.html",
   "https://www.inside-games.jp/article/2026/12/22/193157.html",
   "https://www.inside-games.jp/article/2026/12/22/193156.html",
-  "https://www.inside-games.jp/article/2026/12/22/193155.html",
-  "https://www.inside-games.jp/article/2026/12/22/193154.html"
+  "https://www.inside-games.jp/article/2026/12/22/193155.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202612/98494",
+  "https://dengekionline.com/article/202612/98964",
   "https://dengekionline.com/article/202612/98127",
   "https://dengekionline.com/article/202612/98947",
   "https://dengekionline.com/article/202612/98861",
@@ -4528,9 +4531,7 @@
   "https://dengekionline.com/article/202612/98220",
   "https://dengekionline.com/article/202612/98219",
   "https://dengekionline.com/article/202612/98222",
-  "https://dengekionline.com/article/202612/98149",
-  "https://dengekionline.com/article/202612/98221",
-  "https://dengekionline.com/article/202612/98151"
+  "https://dengekionline.com/article/202612/98149"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21783",
@@ -4683,6 +4684,7 @@
   "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
  ],
  "https://www.gamer.ne.jp/feed/news.rdf": [
+  "https://www.gamer.ne.jp/news/202612310001/",
   "https://www.gamer.ne.jp/news/202612310015/",
   "https://www.gamer.ne.jp/news/202612310013/",
   "https://www.gamer.ne.jp/news/202612310004/",
@@ -5181,7 +5183,6 @@
   "https://www.gamer.ne.jp/news/202612210030/",
   "https://www.gamer.ne.jp/news/202612210029/",
   "https://www.gamer.ne.jp/news/202612210033/",
-  "https://www.gamer.ne.jp/news/202612210032/",
-  "https://www.gamer.ne.jp/news/202612210031/"
+  "https://www.gamer.ne.jp/news/202612210032/"
  ]
 }
