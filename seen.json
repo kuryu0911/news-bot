@@ -1,5 +1,6 @@
 {
  "https://www.4gamer.net/rss/index.xml": [
+  "https://www.4gamer.net/games/794/G079439/20270102001/",
   "https://www.4gamer.net/games/945/G094545/20261228017/",
   "https://www.4gamer.net/games/758/G075801/20261224040/",
   "https://www.4gamer.net/games/005/G000546/20270101006/",
@@ -498,8 +499,7 @@
   "https://www.4gamer.net/games/132/G013280/20261216023/",
   "https://www.4gamer.net/games/067/G106756/20261216025/",
   "https://www.4gamer.net/games/973/G097391/20261216024/",
-  "https://www.4gamer.net/games/067/G106750/20261216019/",
-  "https://www.4gamer.net/games/067/G106752/20261216021/"
+  "https://www.4gamer.net/games/067/G106750/20261216019/"
  ],
  "https://automaton-media.com/feed/": [
   "https://automaton-media.com/?p=488095",
@@ -4063,6 +4063,8 @@
   "http://www.inside-games.jp/article/2026/12/23/193240.html"
  ],
  "https://dengekionline.com/newsSitemap.xml": [
+  "https://dengekionline.com/article/202701/99040",
+  "https://dengekionline.com/article/202701/99053",
   "https://dengekionline.com/article/202701/99050",
   "https://dengekionline.com/article/202701/98986",
   "https://dengekionline.com/article/202701/99051",
@@ -4560,9 +4562,7 @@
   "https://dengekionline.com/article/202612/98288",
   "https://dengekionline.com/article/202612/98378",
   "https://dengekionline.com/article/202612/95452",
-  "https://dengekionline.com/article/202612/98366",
-  "https://dengekionline.com/article/202612/97314",
-  "https://dengekionline.com/article/202612/98355"
+  "https://dengekionline.com/article/202612/98366"
  ],
  "https://cgworld.jp/atom.xml": [
   "tag:cgworld.jp,2026:/flashnews//35.21783",
