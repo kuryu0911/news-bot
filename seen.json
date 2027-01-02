@@ -1062,6 +1062,7 @@
   "https://gamemakers.jp/?p=153103"
  ],
  "https://news.denfaminicogamer.jp/feed": [
+  "https://news.denfaminicogamer.jp/news/270102j",
   "https://news.denfaminicogamer.jp/news/270102i",
   "https://news.denfaminicogamer.jp/news/270102p",
   "https://news.denfaminicogamer.jp/news/270102g",
@@ -1560,8 +1561,7 @@
   "https://news.denfaminicogamer.jp/news/2612172o",
   "https://news.denfaminicogamer.jp/news/261217p",
   "https://news.denfaminicogamer.jp/interview/261217e",
-  "https://news.denfaminicogamer.jp/news/261217m",
-  "https://news.denfaminicogamer.jp/news/261217d"
+  "https://news.denfaminicogamer.jp/news/261217m"
  ],
  "https://www.famitsu.com/newsSitemap.xml": [
   "https://www.famitsu.com/article/202701/99063",
@@ -2928,6 +2928,9 @@
   "http://www.gamespark.jp/article/2026/12/16/176188.html"
  ],
  "https://gamebiz.jp/feed.rss": [
+  "https://gamebiz.jp/news/437410",
+  "https://gamebiz.jp/news/437409",
+  "https://gamebiz.jp/news/437408",
   "https://gamebiz.jp/news/437407",
   "https://gamebiz.jp/news/437406",
   "https://gamebiz.jp/news/437405",
@@ -3424,10 +3427,7 @@
   "https://gamebiz.jp/news/436919",
   "https://gamebiz.jp/news/436920",
   "https://gamebiz.jp/news/436918",
-  "https://gamebiz.jp/news/436917",
-  "https://gamebiz.jp/news/436916",
-  "https://gamebiz.jp/news/436915",
-  "https://gamebiz.jp/news/436914"
+  "https://gamebiz.jp/news/436917"
  ],
  "https://jp.ign.com/feed.xml": [
   "https://jp.ign.com/games/84895/2027-top-20",
